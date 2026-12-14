@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Thailand's Destinations | Thompsons Holidays</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="150" height="65"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Regions
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="koh-yao.html">Koh Yao</a>
+          <a href="phuket.html">Phuket</a>
+          <a href="bangkok.html">Bangkok</a>
+          <a href="koh-samui.html">Koh Samui</a>
+          <a href="krabi.html">Krabi</a>
+          <a href="phi-phi-island.html">Phi Phi Island</a>
+          <a href="koh-lanta.html">Koh Lanta</a>
+          <a href="khao-lak.html">Khao Lak</a>
+          <a href="coconut-island.html">Coconut Island</a>
+          <a href="samet-nangshe.html">Samet Nangshe</a>
+          <a href="khao-sok.html">Khao Sok</a>
+          <a href="chiang-mai.html">Chiang Mai</a>
+          <a href="pattaya.html">Pattaya</a>
+        </div>
+      </div>
+      <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
+      <form class="nav-search" action="regions.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero--page" style="background:linear-gradient(135deg,var(--navy),var(--navy-deep));">
+  <div class="container hero-inner">
+    <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Regions</p>
+    <h1 style="margin-top:10px;">Explore Thailand's Destinations</h1>
+    <p class="lede">Thirteen destinations, each with its own character — from hidden island retreats to Thailand's most iconic beaches and cities. Search by name, or filter by the kind of holiday you're after.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="filter-bar">
+      <div class="filter-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="destSearch" placeholder="Search destinations..." aria-label="Search destinations by name">
+      </div>
+      <div class="filter-chips" role="group" aria-label="Filter by themed holiday">
+        <button class="chip active" data-category="all" type="button">All</button>
+        <button class="chip" data-category="wellness" type="button">Wellness</button>
+        <button class="chip" data-category="family" type="button">Family</button>
+        <button class="chip" data-category="honeymoon" type="button">Honeymoon</button>
+        <button class="chip" data-category="couples" type="button">Couples</button>
+        <button class="chip" data-category="adventure" type="button">Adventure</button>
+        <button class="chip" data-category="weddings" type="button">Weddings</button>
+      </div>
+      <div class="filter-sort">
+        <label for="destSort">Sort</label>
+        <select id="destSort">
+          <option value="featured">Featured</option>
+          <option value="az">Name A&ndash;Z</option>
+          <option value="za">Name Z&ndash;A</option>
+        </select>
+      </div>
+    </div>
+    <p class="filter-count" id="destCount"></p>
+
+    <div class="grid grid-4" id="destGrid">
+
+      <div class="card" data-name="Koh Yao" data-categories="wellness,honeymoon,couples">
+        <img class="card-img" src="img/generic/beach-relax.jpg" alt="Koh Yao, Thailand" loading="lazy">
+        <div class="card-body">
+          <span class="tag">Hidden Gem</span>
+          <h3>Koh Yao</h3>
+          <p>A tranquil island escape reached by speedboat from Phuket — boutique retreats away from the crowds.</p>
+          <a href="koh-yao.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Samet Nangshe" data-categories="adventure,couples">
+        <img class="card-img" src="img/beyond-skywalk-nangshi/beyond-skywalk-hero.webp" alt="Samet Nangshe, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Samet Nangshe</h3>
+          <p>Hillside views over Phang Nga Bay, famous for its glass skywalk and sunrise views over limestone cliffs.</p>
+          <a href="samet-nangshe.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Khao Sok" data-categories="adventure,family">
+        <img class="card-img" src="img/elephant-hills/elephant-hills-drone.webp" alt="Khao Sok, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Khao Sok</h3>
+          <p>Thailand's first luxury tented jungle camp — rainforest, elephants and floating camps.</p>
+          <a href="khao-sok.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Chiang Mai" data-categories="adventure,family,wellness">
+        <img class="card-img" src="img/chiang-mai-location/chiang-mai-hero.webp" alt="Chiang Mai, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Chiang Mai</h3>
+          <p>Thailand's cultural heartland — mountains, temples and ethical elephant encounters.</p>
+          <a href="chiang-mai.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Coconut Island" data-categories="couples,honeymoon,family">
+        <img class="card-img" src="img/coconut-island-location/coconut-island-hero.webp" alt="Coconut Island, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Coconut Island</h3>
+          <p>A secluded paradise off Phuket's coast, with private villas and adults-only lagoons.</p>
+          <a href="coconut-island.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Bangkok" data-categories="family,adventure">
+        <img class="card-img" src="img/bangkok-location/bangkok-hero.webp" alt="Bangkok, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Bangkok</h3>
+          <p>Thailand's vibrant capital — a city of contrasts, where tradition meets modernity.</p>
+          <a href="bangkok.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Pattaya" data-categories="family,adventure">
+        <img class="card-img" src="img/pattaya-location/pattaya-hero.webp" alt="Pattaya, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Pattaya</h3>
+          <p>A lively Gulf-coast destination with an energetic atmosphere and easy island access.</p>
+          <a href="pattaya.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Phuket" data-categories="family,adventure,wellness,weddings">
+        <img class="card-img" src="img/phuket-location/phuket-hero-patong-beach.webp" alt="Phuket, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Phuket</h3>
+          <p>Golden beaches at Patong, Karon, Kata, Rawai and Bang Tao, plus the iconic Big Buddha.</p>
+          <a href="phuket.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Khao Lak" data-categories="wellness,family">
+        <img class="card-img" src="img/khao-lak-location/khao-lak-hero.webp" alt="Khao Lak, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Khao Lak</h3>
+          <p>A peaceful beachfront escape north of Phuket, relaxed and uncrowded.</p>
+          <a href="khao-lak.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Phi Phi Island" data-categories="adventure,couples">
+        <img class="card-img" src="img/phi-phi-location/phi-phi-hero.webp" alt="Phi Phi Island, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Phi Phi Island</h3>
+          <p>Turquoise Andaman waters and unforgettable snorkelling at Maya Bay.</p>
+          <a href="phi-phi-island.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Krabi" data-categories="adventure,couples">
+        <img class="card-img" src="img/krabi-location/krabi-hero.webp" alt="Krabi, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Krabi</h3>
+          <p>Dramatic limestone cliffs, island-hopping and laid-back coastal charm.</p>
+          <a href="krabi.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Koh Samui" data-categories="honeymoon,couples,wellness,weddings">
+        <img class="card-img" src="img/koh-samui-location/koh-samui-hero.webp" alt="Koh Samui, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Koh Samui</h3>
+          <p>Palm-fringed Chaweng Beach, luxury resorts and serene bays perfect for romance.</p>
+          <a href="koh-samui.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+      <div class="card" data-name="Koh Lanta" data-categories="couples,wellness">
+        <img class="card-img" src="img/generic-thailand/island-beach.webp" alt="Koh Lanta, Thailand" loading="lazy">
+        <div class="card-body">
+          <h3>Koh Lanta</h3>
+          <p>A quieter island getaway, relaxed and off the beaten path.</p>
+          <a href="koh-lanta.html" class="card-link">View Destination →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="no-results" id="noResults" hidden>No destinations match your search. Try a different theme or keyword.</p>
+
+  </div>
+</section>
+
+  <div class="container" id="hotelResultsWrap" hidden>
+    <h2 class="hotel-results-head">Matching Properties</h2>
+    <div class="grid grid-4" id="hotelResults">
+      <a class="card" data-name="Treehouse Villas Koh Yao" data-region="Koh Yao" href="treehouse-villas-koh-yao.html">
+        <img class="card-img" src="img/treehouse-villas-koh-yao/villas-exterior.jpg" alt="Treehouse Villas Koh Yao" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Treehouse Villas Koh Yao</h3>
+          <p class="hotel-result-region">Koh Yao</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Paradise Koh Yao" data-region="Koh Yao" href="paradise-koh-yao.html">
+        <img class="card-img" src="img/paradise-koh-yao/main-pool.jpg" alt="Paradise Koh Yao" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Paradise Koh Yao</h3>
+          <p class="hotel-result-region">Koh Yao</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Oceanfront Beach Resort &amp; Spa" data-region="Phuket" href="oceanfront-beach-resort-spa-patong.html">
+        <img class="card-img" src="img/oceanfront-beach-resort-spa-patong/oceanfront-beach-resort-bar-1.webp" alt="Oceanfront Beach Resort &amp; Spa" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Oceanfront Beach Resort &amp; Spa</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Amari Phuket" data-region="Phuket" href="amari-phuket.html">
+        <img class="card-img" src="img/amari-phuket/3-amari-phuket-bird-eye-view.webp" alt="Amari Phuket" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Amari Phuket</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Seaview Patong Hotel" data-region="Phuket" href="seaview-patong-hotel.html">
+        <img class="card-img" src="img/seaview-patong-hotel/seaview-patong-beach-longtail.webp" alt="Seaview Patong Hotel" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Seaview Patong Hotel</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Phuket Graceland Resort &amp; Spa" data-region="Phuket" href="phuket-graceland-resort-spa.html">
+        <img class="card-img" src="img/phuket-graceland-resort-spa/graceland-aerial-beachfront.webp" alt="Phuket Graceland Resort &amp; Spa" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Phuket Graceland Resort &amp; Spa</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="The Kee Resort &amp; Spa" data-region="Phuket" href="the-kee-resort-spa.html">
+        <img class="card-img" src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="The Kee Resort &amp; Spa" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>The Kee Resort &amp; Spa</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Sunset Beach Resort" data-region="Phuket" href="sunset-beach-resort-patong.html">
+        <img class="card-img" src="img/sunset-beach-resort-patong/sunset-hero-pool.webp" alt="Sunset Beach Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★</span>
+          <h3>Sunset Beach Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Centara Grand Beach Resort Phuket" data-region="Phuket" href="centara-grand-beach-resort-phuket.html">
+        <img class="card-img" src="img/centara-grand-beach-resort-phuket/cgbr-hero-lawn.webp" alt="Centara Grand Beach Resort Phuket" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Centara Grand Beach Resort Phuket</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Andaman Seaview Hotel" data-region="Phuket" href="andaman-seaview-hotel-karon.html">
+        <img class="card-img" src="img/andaman-seaview-hotel-karon/andaman-seaview-hero.webp" alt="Andaman Seaview Hotel" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Andaman Seaview Hotel</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Centara Karon Resort" data-region="Phuket" href="centara-karon-resort.html">
+        <img class="card-img" src="img/centara-karon-resort/ckr-hero-pool.webp" alt="Centara Karon Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Centara Karon Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="The Shore at Katathani" data-region="Phuket" href="the-shore-katathani.html">
+        <img class="card-img" src="img/the-shore-katathani/shore-hero-main-pool.webp" alt="The Shore at Katathani" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>The Shore at Katathani</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Katathani Beach Resort" data-region="Phuket" href="katathani-beach-resort.html">
+        <img class="card-img" src="img/katathani-beach-resort/katathani-hero-resort.webp" alt="Katathani Beach Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Katathani Beach Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Centara Kata Resort" data-region="Phuket" href="centara-kata-resort.html">
+        <img class="card-img" src="img/centara-kata-resort/ckt-hero-emerald-pool.webp" alt="Centara Kata Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Centara Kata Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Kata Palm Resort" data-region="Phuket" href="kata-palm-resort.html">
+        <img class="card-img" src="img/kata-palm-resort/kata-palm-pool-bar-2.webp" alt="Kata Palm Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Kata Palm Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="OZO Phuket" data-region="Phuket" href="ozo-phuket.html">
+        <img class="card-img" src="img/ozo-phuket/ozo-hero-pool.webp" alt="OZO Phuket" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>OZO Phuket</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Kata Sea Breeze Resort" data-region="Phuket" href="kata-sea-breeze-resort.html">
+        <img class="card-img" src="img/kata-sea-breeze-resort/ksb-hero-pool.webp" alt="Kata Sea Breeze Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★</span>
+          <h3>Kata Sea Breeze Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Rawai Palm Resort" data-region="Phuket" href="rawai-palm-resort.html">
+        <img class="card-img" src="img/rawai-palm-resort/rawai-hero-pool.webp" alt="Rawai Palm Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Rawai Palm Resort</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="SAii Laguna Phuket" data-region="Phuket" href="saii-laguna-phuket.html">
+        <img class="card-img" src="img/saii-laguna-phuket/saii-hero-aerial.webp" alt="SAii Laguna Phuket" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>SAii Laguna Phuket</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Sunwing Bangtao" data-region="Phuket" href="sunwing-bangtao.html">
+        <img class="card-img" src="img/sunwing-bangtao/sunwing-hero-aerial.webp" alt="Sunwing Bangtao" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Sunwing Bangtao</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Best Western Premier Bangtao" data-region="Phuket" href="best-western-premier-bangtao.html">
+        <img class="card-img" src="img/best-western-premier-bangtao/bwp-bangtao-hero.webp" alt="Best Western Premier Bangtao" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Best Western Premier Bangtao</h3>
+          <p class="hotel-result-region">Phuket</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Landmark Bangkok Hotel" data-region="Bangkok" href="landmark-bangkok-hotel.html">
+        <img class="card-img" src="img/landmark-bangkok-hotel/landmark-hero.webp" alt="Landmark Bangkok Hotel" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Landmark Bangkok Hotel</h3>
+          <p class="hotel-result-region">Bangkok</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Amari Bangkok" data-region="Bangkok" href="amari-bangkok.html">
+        <img class="card-img" src="img/amari-bangkok/amari-bangkok-pool-overview.jpg" alt="Amari Bangkok" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Amari Bangkok</h3>
+          <p class="hotel-result-region">Bangkok</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="The Graph Hotel Bangkok" data-region="Bangkok" href="graph-hotel-bangkok.html">
+        <img class="card-img" src="img/graph-hotel-bangkok/graph-hero.webp" alt="The Graph Hotel Bangkok" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>The Graph Hotel Bangkok</h3>
+          <p class="hotel-result-region">Bangkok</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Century Park Hotel" data-region="Bangkok" href="century-park-hotel.html">
+        <img class="card-img" src="img/century-park-hotel/century-park-hero.webp" alt="Century Park Hotel" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Century Park Hotel</h3>
+          <p class="hotel-result-region">Bangkok</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Amari Koh Samui" data-region="Koh Samui" href="amari-koh-samui.html">
+        <img class="card-img" src="img/amari-koh-samui/amari-koh-samui-beach-1-1.webp" alt="Amari Koh Samui" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Amari Koh Samui</h3>
+          <p class="hotel-result-region">Koh Samui</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Melati Beach Resort &amp; Spa" data-region="Koh Samui" href="melati-beach-resort.html">
+        <img class="card-img" src="img/melati-beach-resort/melati-hero.webp" alt="Melati Beach Resort &amp; Spa" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Melati Beach Resort &amp; Spa</h3>
+          <p class="hotel-result-region">Koh Samui</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Chaba Cabana Beach Resort" data-region="Koh Samui" href="chaba-cabana-beach-resort.html">
+        <img class="card-img" src="img/chaba-cabana-beach-resort/chaba-cabana-hero.webp" alt="Chaba Cabana Beach Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Chaba Cabana Beach Resort</h3>
+          <p class="hotel-result-region">Koh Samui</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Chaweng Regent Beach Resort" data-region="Koh Samui" href="chaweng-regent-beach-resort.html">
+        <img class="card-img" src="img/chaweng-regent-beach-resort/chaweng-regent-hero.webp" alt="Chaweng Regent Beach Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Chaweng Regent Beach Resort</h3>
+          <p class="hotel-result-region">Koh Samui</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Cha Da Thai Village Resort" data-region="Krabi" href="cha-da-thai-village-resort.html">
+        <img class="card-img" src="img/cha-da-thai-village-resort/chada-thai-village-hero.webp" alt="Cha Da Thai Village Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Cha Da Thai Village Resort</h3>
+          <p class="hotel-result-region">Krabi</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Krabi La Playa Resort" data-region="Krabi" href="krabi-la-playa-resort.html">
+        <img class="card-img" src="img/krabi-la-playa-resort/la-playa-hero.webp" alt="Krabi La Playa Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Krabi La Playa Resort</h3>
+          <p class="hotel-result-region">Krabi</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Krabi Chada Resort" data-region="Krabi" href="krabi-chada-resort.html">
+        <img class="card-img" src="img/krabi-chada-resort/krabi-chada-hero.webp" alt="Krabi Chada Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★</span>
+          <h3>Krabi Chada Resort</h3>
+          <p class="hotel-result-region">Krabi</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="SAii Phi Phi Island Village" data-region="Phi Phi Island" href="saii-phi-phi-island-village.html">
+        <img class="card-img" src="img/saii-phi-phi-island-village/saii-phiphi-hero.webp" alt="SAii Phi Phi Island Village" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>SAii Phi Phi Island Village</h3>
+          <p class="hotel-result-region">Phi Phi Island</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Chada Lanta Beach Resort" data-region="Koh Lanta" href="chada-lanta-beach-resort.html">
+        <img class="card-img" src="img/chada-lanta-beach-resort/chada-lanta-hero.webp" alt="Chada Lanta Beach Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Chada Lanta Beach Resort</h3>
+          <p class="hotel-result-region">Koh Lanta</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Mai Khaolak Beach Resort &amp; Spa" data-region="Khao Lak" href="mai-khaolak-beach-resort-spa.html">
+        <img class="card-img" src="img/mai-khaolak-beach-resort-spa/mai-khaolak-hero.webp" alt="Mai Khaolak Beach Resort &amp; Spa" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Mai Khaolak Beach Resort &amp; Spa</h3>
+          <p class="hotel-result-region">Khao Lak</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="X10 Khaolak Resort" data-region="Khao Lak" href="x10-khaolak-resort.html">
+        <img class="card-img" src="img/x10-khaolak-resort/x10-hero.webp" alt="X10 Khaolak Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>X10 Khaolak Resort</h3>
+          <p class="hotel-result-region">Khao Lak</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Khaolak Merlin Resort" data-region="Khao Lak" href="khaolak-merlin-resort.html">
+        <img class="card-img" src="img/khaolak-merlin-resort/merlin-hero.webp" alt="Khaolak Merlin Resort" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Khaolak Merlin Resort</h3>
+          <p class="hotel-result-region">Khao Lak</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Island Escape by Burasari" data-region="Coconut Island" href="island-escape-by-burasari.html">
+        <img class="card-img" src="img/island-escape-by-burasari/island-escape-hero.webp" alt="Island Escape by Burasari" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Island Escape by Burasari</h3>
+          <p class="hotel-result-region">Coconut Island</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Barcelo Coconut Island" data-region="Coconut Island" href="barcelo-coconut-island.html">
+        <img class="card-img" src="img/barcelo-coconut-island/barcelo-hero.webp" alt="Barcelo Coconut Island" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★★</span>
+          <h3>Barcelo Coconut Island</h3>
+          <p class="hotel-result-region">Coconut Island</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Beyond Skywalk Nangshi" data-region="Samet Nangshe" href="beyond-skywalk-nangshi.html">
+        <img class="card-img" src="img/beyond-skywalk-nangshi/beyond-skywalk-hero.webp" alt="Beyond Skywalk Nangshi" loading="lazy">
+        <div class="card-body">
+          <span class="card-stars">★★★★</span>
+          <h3>Beyond Skywalk Nangshi</h3>
+          <p class="hotel-result-region">Samet Nangshe</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Elephant Hills" data-region="Khao Sok" href="elephant-hills.html">
+        <img class="card-img" src="img/elephant-hills/elephant-hills-hero.webp" alt="Elephant Hills" loading="lazy">
+        <div class="card-body">
+          
+          <h3>Elephant Hills</h3>
+          <p class="hotel-result-region">Khao Sok</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="The Bush Camp" data-region="Chiang Mai" href="the-bush-camp.html">
+        <img class="card-img" src="img/the-bush-camp/bush-camp-hero.jpg" alt="The Bush Camp" loading="lazy">
+        <div class="card-body">
+          
+          <h3>The Bush Camp</h3>
+          <p class="hotel-result-region">Chiang Mai</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+      <a class="card" data-name="Hard Rock Hotel Pattaya" data-region="Pattaya" href="hard-rock-hotel-pattaya.html">
+        <img class="card-img" src="img/hard-rock-hotel-pattaya/hard-rock-hero.webp" alt="Hard Rock Hotel Pattaya" loading="lazy">
+        <div class="card-body">
+          
+          <h3>Hard Rock Hotel Pattaya</h3>
+          <p class="hotel-result-region">Pattaya</p>
+          <span class="card-link">View Hotel &amp; Video →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="168" height="73"></a>
+        <p>Thompsons Holidays is a division of Cullinan Holdings Group — South Africa&#x27;s largest tour operator, with over 45 years of travel expertise.</p>
+      </div>
+      <div class="footer-col footer-col--regions">
+        <h4>Destinations</h4>
+        <div class="footer-links footer-links--two">
+        <a href="koh-yao.html">Koh Yao</a>
+        <a href="phuket.html">Phuket</a>
+        <a href="bangkok.html">Bangkok</a>
+        <a href="koh-samui.html">Koh Samui</a>
+        <a href="krabi.html">Krabi</a>
+        <a href="phi-phi-island.html">Phi Phi Island</a>
+        <a href="koh-lanta.html">Koh Lanta</a>
+        <a href="khao-lak.html">Khao Lak</a>
+        <a href="coconut-island.html">Coconut Island</a>
+        <a href="samet-nangshe.html">Samet Nangshe</a>
+        <a href="khao-sok.html">Khao Sok</a>
+        <a href="chiang-mai.html">Chiang Mai</a>
+        <a href="pattaya.html">Pattaya</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <div class="footer-links">
+          <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
+          <a href="regions.html">All Destinations</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Talk To Us</h4>
+        <div class="footer-links">
+          <a href="tel:+27860114548">0860 11 45 48</a>
+          <a href="mailto:thailand@thompsons.co.za">thailand@thompsons.co.za</a>
+          <a href="contact.html">Care Line — 24/7 while you travel</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Thompsons Holidays — a division of Cullinan Holdings Group.</span>
+        <span>Design mockup by Design Dept — content pending final client sign-off.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
