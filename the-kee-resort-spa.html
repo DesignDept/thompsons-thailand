@@ -2,200 +2,128 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Kee Resort &amp; Spa — Hotel Details | Thompsons Holidays</title>
-<meta name="description" content="The Kee Resort &amp; Spa: Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere just moments fr">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Kee Resort &amp; Spa, Patong | Thompsons Holidays</title>
+<meta name="description" content="Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere just moments from the beach.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:wght@400;500;600&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<link rel="stylesheet" href="brochure.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="container">
-    <a href="index.html" class="logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="150" height="65"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <div class="nav-dropdown">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Regions
-          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
-        </button>
-        <div class="nav-dropdown-menu">
-          <a href="koh-yao.html">Koh Yao</a>
-          <a href="phuket.html" class="active">Phuket</a>
-          <a href="bangkok.html">Bangkok</a>
-          <a href="koh-samui.html">Koh Samui</a>
-          <a href="krabi.html">Krabi</a>
-          <a href="phi-phi-island.html">Phi Phi Island</a>
-          <a href="koh-lanta.html">Koh Lanta</a>
-          <a href="khao-lak.html">Khao Lak</a>
-          <a href="coconut-island.html">Coconut Island</a>
-          <a href="samet-nangshe.html">Samet Nangshe</a>
-          <a href="khao-sok.html">Khao Sok</a>
-          <a href="chiang-mai.html">Chiang Mai</a>
-          <a href="pattaya.html">Pattaya</a>
-        </div>
-      </div>
-      <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-      <form class="nav-search" action="regions.html" method="get" role="search">
-        <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
-        <button type="submit" aria-label="Search">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-      </form>
-    </nav>
-  </div>
+<header class="runner runner--hotel is-on" data-runner>
+  <a class="runner-logo" href="index.html"><img src="img/thompsons-logo-white.svg" alt="Thompsons Holidays, back to the brochure" width="84" height="36"></a>
+  <p class="runner-where"><button class="runner-back" type="button" data-back aria-label="Go back to where you were"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back</span></button><span data-where>The Kee Resort &amp; Spa</span><span class="runner-page">Page <span data-page>1–2</span> of 6</span></p>
+  <a class="runner-btn" href="index.html#contents"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg><span><span class="btn-long">Back to </span>Contents</span></a>
 </header>
-
-<section class="hero hero--page" style="background:url('img/the-kee-resort-spa/kee-lobby-2.webp') center/cover no-repeat;">
-  <div class="container hero-inner">
-    <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Regions &nbsp;/&nbsp; <a href="phuket.html">Phuket</a> &nbsp;/&nbsp; The Kee Resort &amp; Spa</p>
-    <span class="eyebrow" style="color:#7EE3FA;">4-Star · Patong</span>
-    <h1>The Kee Resort &amp; Spa</h1>
+<div class="lightbox" data-lightbox hidden>
+  <div class="lb-inner" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <figure><img alt="" data-lb-img><figcaption data-lb-cap></figcaption></figure>
+    <div class="lb-ui">
+      <button class="turn turn--light" type="button" data-lb="-1">Previous</button>
+      <button class="turn turn--light" type="button" data-lb-close>Close</button>
+      <button class="turn turn--light" type="button" data-lb="1">Next</button>
+    </div>
+  </div>
+</div>
+<main class="desk desk--hotel">
+<section class="spread hotel-open" id="overview" data-section="The Kee Resort &amp; Spa" data-pages="1–2">
+  <div class="page page--photo page--photo-static">
+    <div class="photo-hold">
+      <!-- EDIT: hero photo -->
+      <img src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="Open-air lobby with gilded lantern sculptures" fetchpriority="high">
+      <div class="photo-cap">
+        <p class="chap-no">Patong, Phuket</p>
+        <span class="grade" role="img" aria-label="4-star grading">★★★★</span>
+        <h1 class="chap-name hotel-title">The Kee Resort &amp; Spa</h1>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">1</span><span>Phuket</span></footer>
+  </div>
+  <div class="page page--text page--intro">
+    <!-- EDIT: overview paragraphs -->
+    <div class="prose intro"><p class="lead">Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere just moments from the beach.</p><p>Enjoy international cuisine at Kee Kitchen and the Lobby Bar, while the Kee Sky Lounge offers panoramic views over the ocean and vibrant Patong.</p></div>
+    <!-- EDIT: rating, location and map search (uses the hotel address) -->
+    <ul class="hotel-facts">
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span>4-star</span></li>
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Patong, Phuket</span></li>
+      <li><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=The+Kee+Resort+&amp;+Spa,+152/1+Thaveewong+Road,+Patong+Beach,+Kathu,+Phuket+83150,+Thailand" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span>View on map</span></a></li>
+    </ul>
+    <div class="look">
+      <div class="look-text">
+        <h2 class="page-title page-title--xs">Take a look around</h2>
+        <p>Watch the video tour of The Kee Resort &amp; Spa.</p>
+      </div>
+      <!-- EDIT: YouTube video ID (the thumbnail comes from YouTube) -->
+      <div class="video" data-video-wrap><img src="https://img.youtube.com/vi/IPuZqE0rZes/hqdefault.jpg" alt="" loading="lazy"><button class="play" type="button" data-video="IPuZqE0rZes" data-title="The Kee Resort &amp; Spa video"><span class="play-btn" aria-hidden="true"></span><span>Play the video</span></button></div>
+    </div>
+    <a class="pill-link pill-cta" href="index.html#back"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20.5l1.4-4.6A7.5 7.5 0 1 1 20 12.5z"/><path d="M9 11.5h6M9 14.5h4"/></svg><span>Talk to a consultant</span><span class="cta-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <footer class="folio folio--r"><span>The Kee Resort &amp; Spa</span><span class="folio-n">2</span></footer>
   </div>
 </section>
-
-<section class="section">
-  <div class="container">
-    <div class="hotel-layout">
-
-      <div class="hotel-main">
-
-        <section id="overview">
-          <span class="eyebrow">Overview</span>
-          <h2>About The Kee Resort &amp; Spa</h2>
-          <p>Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere just moments from the beach. Enjoy international cuisine at Kee Kitchen and the Lobby Bar, while the Kee Sky Lounge offers panoramic views over the ocean and vibrant Patong.</p>
-        </section>
-
-
-        <section id="video">
-          <span class="eyebrow">Video</span>
-          <h2>Take a Look Around</h2>
-          <div class="video-block" style="background:#000;">
-            <iframe width="560" height="315" style="position:absolute;inset:0;width:100%;height:100%;border:0;" src="https://www.youtube.com/embed/IPuZqE0rZes?si=h2zBQjnOudzyAp6V" title="The Kee Resort &amp; Spa — property video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <p class="video-caption">The Kee Resort &amp; Spa — property video.</p>
-        </section>
-
-
-      </div>
-
-      <aside class="hotel-sidebar">
-        <h4>At a Glance</h4>
-        <div style="position:relative;width:100%;padding-top:66%;border-radius:8px;overflow:hidden;margin:0 0 16px;">
-          <iframe src="https://maps.google.com/maps?q=The%20Kee%20Resort%20%26%20Spa%2C%20152/1%20Thaveewong%20Road%2C%20Patong%20Beach%2C%20Kathu%2C%20Phuket%2083150%2C%20Thailand&t=&z=15&ie=UTF8&iwloc=&output=embed" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map — The Kee Resort &amp; Spa"></iframe>
-        </div>
-        <div class="hotel-fact"><span>Location</span><span>Patong, Phuket</span></div>
-        <div class="hotel-fact"><span>Rating</span><span>4-Star</span></div>
-        <div class="hotel-fact"><span>Region</span><span>Phuket</span></div>
-        <p class="note">Prices, room types and availability supplied on request via Thompsons Holidays.</p>
-      </aside>
-
+<section class="spread spread--gallery" id="gallery" data-section="In pictures" data-pages="3–4">
+  <div class="page page--stage">
+    <!-- EDIT: photos. Every photo of the hotel appears once here, hero first. -->
+    <div class="stage" data-stage tabindex="0" aria-roledescription="carousel" aria-label="Photos of The Kee Resort &amp; Spa">
+      <figure class="slide" data-slide="0" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="Open-air lobby with gilded lantern sculptures" loading="eager"><figcaption>Open-air lobby with gilded lantern sculptures</figcaption></figure><figure class="slide is-active" data-slide="1"><img src="img/the-kee-resort-spa/kee-pool-bar-011.webp" alt="Swim-up pool bar under sail canopies" loading="eager"><figcaption>Swim-up pool bar under sail canopies</figcaption></figure><figure class="slide" data-slide="2" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-pool-bar-043.webp" alt="Pool courtyard with loungers and orange parasols" loading="lazy"><figcaption>Pool courtyard with loungers and orange parasols</figcaption></figure><figure class="slide" data-slide="3" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-lobby-3.webp" alt="Hotel entrance and Kee Sky Lounge tower" loading="lazy"><figcaption>Hotel entrance and Kee Sky Lounge tower</figcaption></figure><figure class="slide" data-slide="4" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-spa-058.webp" alt="Spa treatment room with Sino-Portuguese detailing" loading="lazy"><figcaption>Spa treatment room with Sino-Portuguese detailing</figcaption></figure><figure class="slide" data-slide="5" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-spa-2.webp" alt="Open-air Thai massage pavilion" loading="lazy"><figcaption>Open-air Thai massage pavilion</figcaption></figure><figure class="slide" data-slide="6" aria-hidden="true"><img src="img/the-kee-resort-spa/kee-spa-096-with-staff.webp" alt="Spa terrace with pebble mosaic paving" loading="lazy"><figcaption>Spa terrace with pebble mosaic paving</figcaption></figure>
+      <button class="stage-nav stage-nav--prev" type="button" data-step="-1" aria-label="Previous photo"><span aria-hidden="true">&#8249;</span></button>
+      <button class="stage-nav stage-nav--next" type="button" data-step="1" aria-label="Next photo"><span aria-hidden="true">&#8250;</span></button>
+      <button class="stage-zoom" type="button" data-zoom>View full size</button>
+      <p class="stage-count" aria-live="polite"><span data-cur>2</span> / 7</p>
+      <div class="stage-bar" aria-hidden="true"><span data-bar style="width:14.286%;margin-left:14.286%"></span></div>
     </div>
+    <footer class="folio folio--l"><span class="folio-n">3</span><span>Phuket</span></footer>
+  </div>
+  <div class="page page--thumbs">
+    <h2 class="page-title page-title--sm">In pictures</h2>
+    <div class="thumbs" style="grid-template-columns:repeat(4,1fr)"><button class="thumb" type="button" data-thumb="0" aria-label="Show photo 1: Open-air lobby with gilded lantern sculptures" style="grid-column:span 2"><img src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="" loading="lazy"></button><button class="thumb is-active" type="button" data-thumb="1" aria-label="Show photo 2: Swim-up pool bar under sail canopies" aria-current="true"><img src="img/the-kee-resort-spa/kee-pool-bar-011.webp" alt="" loading="lazy"></button><button class="thumb" type="button" data-thumb="2" aria-label="Show photo 3: Pool courtyard with loungers and orange parasols"><img src="img/the-kee-resort-spa/kee-pool-bar-043.webp" alt="" loading="lazy"></button><button class="thumb" type="button" data-thumb="3" aria-label="Show photo 4: Hotel entrance and Kee Sky Lounge tower"><img src="img/the-kee-resort-spa/kee-lobby-3.webp" alt="" loading="lazy"></button><button class="thumb" type="button" data-thumb="4" aria-label="Show photo 5: Spa treatment room with Sino-Portuguese detailing"><img src="img/the-kee-resort-spa/kee-spa-058.webp" alt="" loading="lazy"></button><button class="thumb" type="button" data-thumb="5" aria-label="Show photo 6: Open-air Thai massage pavilion"><img src="img/the-kee-resort-spa/kee-spa-2.webp" alt="" loading="lazy"></button><button class="thumb" type="button" data-thumb="6" aria-label="Show photo 7: Spa terrace with pebble mosaic paving"><img src="img/the-kee-resort-spa/kee-spa-096-with-staff.webp" alt="" loading="lazy"></button></div>
+    <div class="offer offer--card">
+      <h2 class="page-title page-title--sm">What's on offer</h2>
+      <!-- EDIT: highlights -->
+      <ul class="highlights"><li><img src="img/icons/pool%20icon%402x.webp" alt="" width="40" height="40"><span>Pool</span></li><li><img src="img/icons/bar%20icon%402x.webp" alt="" width="40" height="40"><span>Restaurant &amp; bar</span></li><li><img src="img/icons/spa%20icon%402x.webp" alt="" width="40" height="40"><span>Spa &amp; wellness</span></li><li><img src="img/icons/Gym.svg" alt="" width="40" height="40"><span>Gym</span></li><li><img src="img/icons/family%402x.webp" alt="" width="40" height="40"><span>Family friendly</span></li><li><img src="img/icons/wifi%20icon%402x.webp" alt="" width="40" height="40"><span>WiFi</span></li></ul>
+    </div>
+    <footer class="folio folio--r"><span>The Kee Resort &amp; Spa</span><span class="folio-n">4</span></footer>
   </div>
 </section>
-
-<section id="gallery" style="padding:0 0 20px;">
-  <div class="container" style="margin-bottom:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;">
-    <div>
-      <span class="eyebrow">Gallery</span>
-      <h2 style="margin:0;">The Kee Resort &amp; Spa in Pictures</h2>
+<section class="spread spread--mosaic" id="sightseeing" data-section="Sightseeing in Phuket" data-pages="5–6">
+  <div class="page page--mosaic mosaic-l">
+    <div class="tile tile--title">
+      <h2>Sightseeing in Phuket</h2>
+      <p>Things to see and do while you're staying at The Kee Resort &amp; Spa.</p>
     </div>
-    <p class="note" style="margin:0;">Use the arrows or click a side image — click the centre image to enlarge.</p>
+    <!-- EDIT: sightseeing (shared by every hotel in this destination) -->
+    <figure class="tile">
+        <img src="img/destinations/phuket-old-town-shophouses-hd.webp" alt="Phuket City and Big Buddha" loading="lazy">
+        <figcaption><h3>Phuket City and Big Buddha</h3><p>Wander the colourful Sino-Portuguese shophouses of Old Phuket Town, then head up Nakkerd Hill to the white marble Big Buddha for views across the island.</p></figcaption>
+      </figure>
+    <figure class="tile">
+        <img src="img/destinations/phuket-andamanda-water-park.webp" alt="Andaman Phuket Water Park" loading="lazy">
+        <figcaption><h3>Andaman Phuket Water Park</h3><p>A full day of slides, wave pools and lazy rivers, and a firm favourite with families.</p></figcaption>
+      </figure>
+    <footer class="folio folio--l"><span class="folio-n">5</span><span>Phuket</span></footer>
   </div>
-  <div class="gallery-slider-wrap">
-    <button class="gallery-nav gallery-nav--prev" type="button" aria-label="Previous images">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-    </button>
-    <button class="gallery-nav gallery-nav--next" type="button" aria-label="Next images">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-    </button>
-    <div class="gallery-grid gallery-coverflow" tabindex="0" aria-label="The Kee Resort &amp; Spa photo gallery">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="Open-air lobby with gilded lantern sculptures" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-pool-bar-011.webp" alt="Swim-up pool bar under sail canopies" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-pool-bar-043.webp" alt="Pool courtyard with loungers and orange parasols" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-lobby-3.webp" alt="Hotel entrance and Kee Sky Lounge tower" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-spa-058.webp" alt="Spa treatment room with Sino-Portuguese detailing" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-spa-2.webp" alt="Open-air Thai massage pavilion" loading="lazy">
-      <img class="gallery-item" src="img/the-kee-resort-spa/kee-spa-096-with-staff.webp" alt="Spa terrace with pebble mosaic paving" loading="lazy">
-    </div>
-  </div>
-  <div class="container" style="margin-top:6px;">
-    <div class="gallery-dots"></div>
+  <div class="page page--mosaic mosaic-r mosaic-r--4">
+    <figure class="tile">
+        <img src="img/phuket-location/phuket-james-bond-island.webp" alt="Limestone karsts of James Bond Island in Phang Nga Bay" loading="lazy">
+        <figcaption><h3>Phang Nga Bay and James Bond Island</h3><p>Cruise between towering limestone islands and sea caves by longtail or speedboat.</p></figcaption>
+      </figure>
+    <figure class="tile">
+        <img src="img/destinations/khaolak-similan-islands.webp" alt="Aerial view of a Similan Islands bay with turquoise reefs" loading="lazy">
+        <figcaption><h3>Similan Islands</h3><p>Ranked among the top 10 diving and snorkelling destinations in the world due to their blindingly white sand beaches, dramatic rock formations, and incredibly clear turquoise waters with visibility reaching up to 30 metres.</p></figcaption>
+      </figure>
+    <figure class="tile">
+        <img src="img/phuket-location/phuket-promthep-cape.webp" alt="Sunset at Promthep Cape" loading="lazy">
+        <figcaption><h3>Promthep Cape</h3><p>Phuket&#x27;s southern tip and the island&#x27;s favourite spot to watch the sun go down.</p></figcaption>
+      </figure>
+    <figure class="tile tile--photo">
+        <img src="img/destinations/phuket-patong-beach.webp" alt="Patong Beach" loading="lazy">
+      </figure>
+    <a class="tile tile--link" href="phuket.html#sightseeing">
+        <span>Plan your days in Phuket</span><strong>More about Phuket</strong>
+      </a>
+    <footer class="folio folio--r"><span>Sightseeing in Phuket</span><span class="folio-n">6</span></footer>
   </div>
 </section>
-
-<section class="section">
-  <div class="container">
-    <section id="amenities">
-          <span class="eyebrow">Highlights</span>
-          <h2>What's On Offer</h2>
-          <div class="amenities-grid">
-            <div class="amenity"><div class="amenity-icon">P</div><p>Pool</p></div>
-            <div class="amenity"><div class="amenity-icon">R</div><p>Restaurant &amp; Bar</p></div>
-            <div class="amenity"><div class="amenity-icon">S</div><p>Spa &amp; Wellness</p></div>
-            <div class="amenity"><div class="amenity-icon">F</div><p>Family Friendly</p></div>
-            <div class="amenity"><div class="amenity-icon">W</div><p>WiFi</p></div>
-            <div class="amenity"><div class="amenity-icon">D</div><p>24hr Front Desk</p></div>
-          </div>
-          <div class="placeholder" style="margin-top:22px;">
-            <strong>To Be Confirmed</strong>
-            Exact facilities, room types and inclusions to be confirmed with the property before publishing — categories above are indicative.
-          </div>
-        </section>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="168" height="73"></a>
-        <p>Thompsons Holidays is a division of Cullinan Holdings Group — South Africa&#x27;s largest tour operator, with over 45 years of travel expertise.</p>
-      </div>
-      <div class="footer-col footer-col--regions">
-        <h4>Destinations</h4>
-        <div class="footer-links footer-links--two">
-        <a href="koh-yao.html">Koh Yao</a>
-        <a href="phuket.html">Phuket</a>
-        <a href="bangkok.html">Bangkok</a>
-        <a href="koh-samui.html">Koh Samui</a>
-        <a href="krabi.html">Krabi</a>
-        <a href="phi-phi-island.html">Phi Phi Island</a>
-        <a href="koh-lanta.html">Koh Lanta</a>
-        <a href="khao-lak.html">Khao Lak</a>
-        <a href="coconut-island.html">Coconut Island</a>
-        <a href="samet-nangshe.html">Samet Nangshe</a>
-        <a href="khao-sok.html">Khao Sok</a>
-        <a href="chiang-mai.html">Chiang Mai</a>
-        <a href="pattaya.html">Pattaya</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>About</h4>
-        <div class="footer-links">
-          <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-          <a href="regions.html">All Destinations</a>
-          <a href="contact.html">Contact Us</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Talk To Us</h4>
-        <div class="footer-links">
-          <a href="tel:+27860114548">0860 11 45 48</a>
-          <a href="mailto:thailand@thompsons.co.za">thailand@thompsons.co.za</a>
-          <a href="contact.html">Care Line — 24/7 while you travel</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <span>© 2026 Thompsons Holidays — a division of Cullinan Holdings Group.</span>
-        <span>Design mockup by Design Dept — content pending final client sign-off.</span>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+</main>
+<script src="brochure-hotel.js"></script>
 </body>
 </html>

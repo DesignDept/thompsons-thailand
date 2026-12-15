@@ -2,172 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pattaya Holiday Packages | Thompsons Holidays</title>
-<meta name="description" content="Explore Pattaya with Thompsons Holidays — sightseeing, hotels sorted by star rating, and everything you need to know.">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pattaya Holidays | Thompsons Holidays</title>
+<meta name="description" content="A lively Gulf-coast destination with an energetic atmosphere and easy island access, Pattaya pairs a long beachfront strip with nightlife, dining and famil">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:wght@400;500;600&family=Dancing+Script:wght@700&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<link rel="stylesheet" href="brochure.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="container">
-    <a href="index.html" class="logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="150" height="65"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <div class="nav-dropdown">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Regions
-          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
-        </button>
-        <div class="nav-dropdown-menu">
-          <a href="koh-yao.html">Koh Yao</a>
-          <a href="phuket.html">Phuket</a>
-          <a href="bangkok.html">Bangkok</a>
-          <a href="koh-samui.html">Koh Samui</a>
-          <a href="krabi.html">Krabi</a>
-          <a href="phi-phi-island.html">Phi Phi Island</a>
-          <a href="koh-lanta.html">Koh Lanta</a>
-          <a href="khao-lak.html">Khao Lak</a>
-          <a href="coconut-island.html">Coconut Island</a>
-          <a href="samet-nangshe.html">Samet Nangshe</a>
-          <a href="khao-sok.html">Khao Sok</a>
-          <a href="chiang-mai.html">Chiang Mai</a>
-          <a href="pattaya.html" class="active">Pattaya</a>
-        </div>
-      </div>
-      <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-      <form class="nav-search" action="regions.html" method="get" role="search">
-        <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
-        <button type="submit" aria-label="Search">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-      </form>
-    </nav>
-  </div>
+<header class="runner runner--hotel is-on" data-runner>
+  <a class="runner-logo" href="index.html"><img src="img/thompsons-logo-white.svg" alt="Thompsons Holidays, back to the brochure" width="84" height="36"></a>
+  <p class="runner-where"><button class="runner-back" type="button" data-back aria-label="Go back to where you were"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back</span></button><span data-where>Pattaya</span><span class="runner-page">Page <span data-page>1–2</span> of 4</span></p>
+  <a class="runner-btn" href="index.html#contents"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg><span><span class="btn-long">Back to </span>Contents</span></a>
 </header>
-
-<section class="hero hero--page" style="background:url('img/pattaya-location/pattaya-hero.webp') center/cover no-repeat;">
-  <div class="container hero-inner">
-    <p class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Regions &nbsp;/&nbsp; Pattaya</p>
-    <span class="eyebrow" style="color:#7EE3FA;">Gulf-Coast Energy</span>
+<main class="desk desk--hotel desk--region">
+<section class="spread spread--full" id="overview" data-section="Pattaya" data-pages="1–2">
+  <!-- EDIT: destination photo (runs across both pages) -->
+  <img class="full-img" src="img/destinations/pattaya-ko-lan-tawaen.webp" alt="Pattaya, Thailand" fetchpriority="high">
+  <div class="full-title">
+    <p class="full-eyebrow">Gulf-Coast Energy</p>
     <h1>Pattaya</h1>
   </div>
+  <div class="full-copy">
+    <!-- EDIT: destination introduction -->
+    <p class="lead">A lively Gulf-coast destination with an energetic atmosphere and easy island access, Pattaya pairs a long beachfront strip with nightlife, dining and family attractions — a different, more built-up energy than Thailand&#x27;s Andaman coast resorts.</p><p>It&#x27;s well suited to travellers wanting nightlife and convenience alongside the beach.</p>
+    <a class="map-link map-link--light" href="https://www.google.com/maps/search/?api=1&query=Pattaya,+Thailand" target="_blank" rel="noopener">View Pattaya on map</a>
+  </div>
+  <div class="page page--ghost"><footer class="folio folio--l"><span class="folio-n">1</span><span>Pattaya</span></footer></div><div class="page page--ghost"><footer class="folio folio--r"><span>Thailand, Pattaya</span><span class="folio-n">2</span></footer></div>
 </section>
-
-<section class="section section--tight">
-  <div class="container">
-    <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;">
-      <div class="region-intro">
-        <span class="eyebrow">About The Region</span>
-        <h2 style="margin-bottom:14px;">Pattaya at a Glance</h2>
-          <p>A lively Gulf-coast destination with an energetic atmosphere and easy island access, Pattaya pairs a long beachfront strip with nightlife, dining and family attractions — a different, more built-up energy than Thailand&#x27;s Andaman coast resorts.</p>
-          <p style="margin-top:14px;">It&#x27;s well suited to travellers wanting nightlife and convenience alongside the beach.</p>
-        </div>
-      <div style="position:relative;width:100%;padding-top:78%;border-radius:8px;overflow:hidden;background:#000;">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124458.38090711254!2d100.84035850492515!3d12.886849763070954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310295924d31d7e3%3A0xa97ff301a9bd10ff!2sPattaya%20City%2C%20Bang%20Lamung%20District%2C%20Chon%20Buri%2020150%2C%20Thailand!5e0!3m2!1sen!2sza!4v1789117815772!5m2!1sen!2sza" title="Map of Pattaya, Thailand" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
+<section class="spread spread--cards" id="stay" data-section="Hotels and sightseeing in Pattaya" data-pages="3–4">
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="hard-rock-hotel-pattaya.html">
+        <span class="rcard-img"><img src="img/hard-rock-hotel-pattaya/hard-rock-pool%20HERO.webp" alt="Hard Rock Hotel Pattaya" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Pattaya</span>
+          <span class="rcard-name">Hard Rock Hotel Pattaya</span>
+          <span class="rcard-blurb">A vibrant beachfront hotel in the heart of Pattaya, combining bold rock &#x27;n&#x27; roll style with modern comfort. Enjoy spacious rooms, a lively pool scene, great dining, and a fun, energetic atmosphere just steps from the beach and city attractions.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--l"><span class="folio-n">3</span><span>Pattaya</span></footer></div>
+  <div class="page page--mosaic page--sight1" id="sightseeing" style="grid-template-rows:auto 1.25fr 1fr">
+    <div class="tile tile--title tile--wide">
+      <h2>Sightseeing in Pattaya</h2>
+      <p>Things to see and do in Pattaya.</p>
     </div>
+    <figure class="tile tile--wide">
+        <img src="img/destinations/pattaya-viewpoint.webp" alt="Beachfront Strip" loading="lazy">
+        <figcaption><h3>Beachfront Strip</h3><p>Pattaya&#x27;s palm-lined beach road, busy from morning to night.</p></figcaption>
+      </figure><figure class="tile">
+        <img src="img/pattaya-location/alcazar-cabaret.webp" alt="Alcazar cabaret show in Pattaya" loading="lazy">
+        <figcaption><h3>Nightlife &amp; Dining</h3><p>Shows, rooftop bars and international restaurants.</p></figcaption>
+      </figure><figure class="tile">
+        <img src="img/destinations/pattaya-ko-lan-thian.webp" alt="Island Day Trips" loading="lazy">
+        <figcaption><h3>Island Day Trips</h3><p>Clear water and beaches on Koh Larn, a short ferry ride away.</p></figcaption>
+      </figure>
+    <footer class="folio folio--r"><span>Thailand, Sightseeing in Pattaya</span><span class="folio-n">4</span></footer>
   </div>
 </section>
-
-<section class="section" style="background:var(--offwhite);">
-  <div class="container">
-    <span class="eyebrow">Where To Stay</span>
-    <h2 style="margin-bottom:6px;">Where to Stay in Pattaya</h2>
-    <p class="lede" style="margin-bottom:30px;">Sorted by star rating within each area.</p>
-    <a class="hotel" href="hard-rock-hotel-pattaya.html" style="display:grid;">
-      <img class="hotel-img" src="img/hard-rock-hotel-pattaya/hard-rock-hero.webp" alt="Beachfront pool at Hard Rock Hotel Pattaya" loading="lazy">
-      <div class="hotel-body">
-        <span class="stars">Pattaya</span>
-        <h3>Hard Rock Hotel Pattaya</h3>
-        <p>A vibrant beachfront hotel in the heart of Pattaya, combining bold rock &#x27;n&#x27; roll style with modern comfort. Enjoy spacious rooms, a lively pool scene, great dining, and a fun, energetic atmosphere just steps from the beach and city attractions.</p>
-        
-        <span class="card-link" style="margin-top:12px;display:inline-block;">View Hotel &amp; Video →</span>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-<section class="section section--tight" id="sightseeing">
-  <div class="container">
-    <span class="eyebrow">Sightseeing &amp; Things To Do</span>
-    <h2 style="margin-bottom:8px;">Make the Most of Pattaya</h2>
-    <div class="sightseeing-grid">
-      <div class="sightseeing-item">
-        <img class="sightseeing-thumb" src="img/pattaya-location/buddha-mountain.webp" alt="Buddha Mountain at Khao Chi Chan" loading="lazy">
-        <h4>Beachfront Strip</h4>
-        <p>Draft copy — to be confirmed with the client.</p>
-      </div>
-      <div class="sightseeing-item">
-        <img class="sightseeing-thumb" src="img/pattaya-location/alcazar-cabaret.webp" alt="Alcazar cabaret show in Pattaya" loading="lazy">
-        <h4>Nightlife &amp; Dining</h4>
-        <p>Draft copy — to be confirmed with the client.</p>
-      </div>
-      <div class="sightseeing-item">
-        <img class="sightseeing-thumb" src="img/pattaya-location/amazone-waterpark.webp" alt="Cartoon Network Amazone waterpark" loading="lazy">
-        <h4>Island Day Trips</h4>
-        <p>Draft copy — to be confirmed with the client.</p>
-      </div>
-    </div>
-    <div class="placeholder" style="margin-top:24px;">
-      <strong>Draft Copy</strong>
-      Sightseeing write-ups above are draft placeholders pending client confirmation — see the source brief for the specific gaps flagged.
-    </div>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="168" height="73"></a>
-        <p>Thompsons Holidays is a division of Cullinan Holdings Group — South Africa&#x27;s largest tour operator, with over 45 years of travel expertise.</p>
-      </div>
-      <div class="footer-col footer-col--regions">
-        <h4>Destinations</h4>
-        <div class="footer-links footer-links--two">
-        <a href="koh-yao.html">Koh Yao</a>
-        <a href="phuket.html">Phuket</a>
-        <a href="bangkok.html">Bangkok</a>
-        <a href="koh-samui.html">Koh Samui</a>
-        <a href="krabi.html">Krabi</a>
-        <a href="phi-phi-island.html">Phi Phi Island</a>
-        <a href="koh-lanta.html">Koh Lanta</a>
-        <a href="khao-lak.html">Khao Lak</a>
-        <a href="coconut-island.html">Coconut Island</a>
-        <a href="samet-nangshe.html">Samet Nangshe</a>
-        <a href="khao-sok.html">Khao Sok</a>
-        <a href="chiang-mai.html">Chiang Mai</a>
-        <a href="pattaya.html">Pattaya</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>About</h4>
-        <div class="footer-links">
-          <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-          <a href="regions.html">All Destinations</a>
-          <a href="contact.html">Contact Us</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Talk To Us</h4>
-        <div class="footer-links">
-          <a href="tel:+27860114548">0860 11 45 48</a>
-          <a href="mailto:thailand@thompsons.co.za">thailand@thompsons.co.za</a>
-          <a href="contact.html">Care Line — 24/7 while you travel</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <span>© 2026 Thompsons Holidays — a division of Cullinan Holdings Group.</span>
-        <span>Design mockup by Design Dept — content pending final client sign-off.</span>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+</main>
+<script src="brochure-hotel.js"></script>
 </body>
 </html>

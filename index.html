@@ -2,1073 +2,877 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Thailand Holiday Packages | Thompsons Holidays</title>
-<meta name="description" content="Book your Thailand holiday with Thompsons Holidays. Curated hotels across 13 destinations — Koh Yao, Phuket, Bangkok, Koh Samui, Krabi, Chiang Mai and more.">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Thailand holidays with Thompsons Holidays: 43 hand-picked hotels across 13 destinations, including Phuket, Koh Samui, Krabi, Bangkok and Chiang Mai.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:wght@400;500;600&family=Dancing+Script:wght@700&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+<link rel="stylesheet" href="brochure.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="container">
-    <a href="index.html" class="logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="150" height="65"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav">
-      <a href="index.html" class="active">Home</a>
-      <div class="nav-dropdown">
-        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">Regions
-          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 1l4 4 4-4"/></svg>
-        </button>
-        <div class="nav-dropdown-menu">
-          <a href="koh-yao.html">Koh Yao</a>
-          <a href="phuket.html">Phuket</a>
-          <a href="bangkok.html">Bangkok</a>
-          <a href="koh-samui.html">Koh Samui</a>
-          <a href="krabi.html">Krabi</a>
-          <a href="phi-phi-island.html">Phi Phi Island</a>
-          <a href="koh-lanta.html">Koh Lanta</a>
-          <a href="khao-lak.html">Khao Lak</a>
-          <a href="coconut-island.html">Coconut Island</a>
-          <a href="samet-nangshe.html">Samet Nangshe</a>
-          <a href="khao-sok.html">Khao Sok</a>
-          <a href="chiang-mai.html">Chiang Mai</a>
-          <a href="pattaya.html">Pattaya</a>
-        </div>
-      </div>
-      <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-      <form class="nav-search" action="regions.html" method="get" role="search">
-        <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
-        <button type="submit" aria-label="Search">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-      </form>
-    </nav>
-  </div>
+<header class="runner" data-runner>
+  <a class="runner-logo" href="#cover"><img src="img/thompsons-logo-white.svg" alt="Thompsons Holidays" width="84" height="36"></a>
+  <p class="runner-where"><button class="runner-back" type="button" data-back aria-label="Go back to where you were"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back</span></button><span data-where>Cover</span><span class="runner-page">Page <span data-page>1</span> of 40</span></p>
+  <button class="runner-btn" type="button" data-toc-open aria-expanded="false" aria-controls="toc-panel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="3.5" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="3.5" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg><span>Contents</span></button>
 </header>
 
-<section class="hero hero--home" style="background:url('img/home-hero.jpg') center/cover no-repeat;">
-  <div class="container hero-inner">
-    <span class="eyebrow">Thailand Holiday Packages</span>
-    <h1 style="font-size:clamp(1.8rem,3.4vw,2.6rem);">From Hidden Island Retreats to Vibrant City Escapes</h1>
-    <p class="lede">Hand-picked hotels across 13 Thailand destinations — booking your holiday with Thompsons Holidays is hassle-free.</p>
+<div class="toc-panel" id="toc-panel" hidden>
+  <div class="toc-sheet" role="dialog" aria-modal="true" aria-labelledby="toc-h">
+    <div class="toc-head"><h2 id="toc-h">Contents</h2><button class="runner-btn" type="button" data-toc-close>Close</button></div>
+    <ol class="toc toc--panel"><li><a href="#map"><span>Map of Thailand</span><span>2</span></a></li><li><a href="#contents"><span>Contents</span><span>3</span></a></li><li><a href="#welcome"><span>Welcome to Thailand</span><span>4</span></a></li><li><a href="#kbyg"><span>Know before you go</span><span>5</span></a></li><li><a href="#picks"><span>Featured hotels</span><span>6</span></a></li><li><a href="#koh-yao"><span>Koh Yao</span><span>8</span></a></li><li><a href="#phuket"><span>Phuket</span><span>10</span></a></li><li><a href="#bangkok"><span>Bangkok</span><span>16</span></a></li><li><a href="#koh-samui"><span>Koh Samui</span><span>18</span></a></li><li><a href="#krabi"><span>Krabi</span><span>20</span></a></li><li><a href="#phi-phi-island"><span>Phi Phi Island</span><span>22</span></a></li><li><a href="#koh-lanta"><span>Koh Lanta</span><span>24</span></a></li><li><a href="#khao-lak"><span>Khao Lak</span><span>26</span></a></li><li><a href="#coconut-island"><span>Coconut Island</span><span>28</span></a></li><li><a href="#samet-nangshe"><span>Samet Nangshe</span><span>30</span></a></li><li><a href="#khao-sok"><span>Khao Sok</span><span>32</span></a></li><li><a href="#chiang-mai"><span>Chiang Mai</span><span>34</span></a></li><li><a href="#pattaya"><span>Pattaya</span><span>36</span></a></li><li><a href="#why"><span>Why travel with Thompsons</span><span>38</span></a></li><li><a href="#back"><span>Contact us</span><span>40</span></a></li></ol>
+  </div>
+</div>
+<main class="desk desk--home">
+<section class="sheet cover" id="cover" data-section="Cover" data-pages="1">
+  <img class="cover-img" src="img/home/cover-railay-sunset.webp" alt="Railay Beach and its limestone cliffs at sunset, Krabi" fetchpriority="high">
+  <div class="cover-shade" aria-hidden="true"></div>
+  <div class="cover-top">
+    <img class="cover-logo" src="img/thompsons-logo-white.svg" alt="Thompsons Holidays" width="150" height="65">
+    <span class="cover-edition">Holiday collection</span>
+  </div>
+  <div class="cover-body">
+    <h1 class="cover-title">Thailand</h1>
+    <p class="cover-sub">Explore the Thompsons Holidays collection, from hidden island retreats and turquoise bays to vibrant cities and jungle hideaways, all tailored to you and booked hassle-free.</p>
+    <a class="cover-open" href="#contents">Open the brochure</a>
   </div>
 </section>
-
-<section class="featured">
-  <div class="container">
-    <div class="featured-head">
-      <span class="eyebrow">Featured Properties</span>
-    </div>
-    <div class="banner" data-banner>
-      <div class="banner-viewport">
-        <div class="banner-track">
-          <article class="banner-slide">
-            <img class="banner-img" src="img/centara-grand-beach-resort-phuket/cgbr-hero-lawn.webp" alt="The Lawn and lagoon pool at Centara Grand Beach Resort Phuket" loading="lazy">
-            <div class="banner-panel">
-              <span class="card-stars">★★★★★</span>
-              <h3>Centara Grand Beach Resort Phuket</h3>
-              <p class="banner-meta">Phuket · Karon</p>
-              <p>Centara Grand Beach Resort Phuket in Karon is a luxurious beachfront retreat set along the pristine sands of Karon Beach, framed by lush green hills.</p>
-              <a class="banner-cta" href="centara-grand-beach-resort-phuket.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <img class="banner-img" src="img/kata-sea-breeze-resort/ksb-hero-pool.webp" alt="Pool courtyard at Kata Sea Breeze Resort" loading="lazy">
-            <div class="banner-panel">
-              <span class="card-stars">★★★ +</span>
-              <h3>Kata Sea Breeze Resort</h3>
-              <p class="banner-meta">Phuket · Kata</p>
-              <p>Kata Sea Breeze is located in the heart of Kata Beach, making it an ideal choice for travellers seeking a relaxing and comfortable getaway.</p>
-              <a class="banner-cta" href="kata-sea-breeze-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <img class="banner-img" src="img/katathani-beach-resort/katathani-hero-resort.webp" alt="Aerial view of Katathani Phuket Beach Resort" loading="lazy">
-            <div class="banner-panel">
-              <span class="card-stars">★★★★★</span>
-              <h3>Katathani Beach Resort</h3>
-              <p class="banner-meta">Phuket · Kata</p>
-              <p>Katathani Phuket Beach Resort is a sprawling 5-star beachfront retreat on Kata Noi Beach, offering a choice of rooms, suites and pool villas set across landscaped gardens.</p>
-              <a class="banner-cta" href="katathani-beach-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <img class="banner-img" src="img/sunwing-bangtao/sunwing-hero-aerial.webp" alt="Aerial view of Sunwing Bangtao Beach" loading="lazy">
-            <div class="banner-panel">
-              <span class="card-stars">★★★★</span>
-              <h3>Sunwing Bangtao</h3>
-              <p class="banner-meta">Phuket · Bangtao</p>
-              <p>Sunwing Bangtao is a vibrant, family-friendly resort just steps from Bangtao Beach, designed with spacious studios and suites that cater perfectly to couples and families.</p>
-              <a class="banner-cta" href="sunwing-bangtao.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <img class="banner-img" src="img/best-western-premier-bangtao/bwp-bangtao-hero.webp" alt="Beachfront pools at Best Western Premier Bangtao Beach" loading="lazy">
-            <div class="banner-panel">
-              <span class="card-stars">★★★★</span>
-              <h3>Best Western Premier Bangtao</h3>
-              <p class="banner-meta">Phuket · Bangtao</p>
-              <p>The resort is ideally situated on the white sandy beach of Bangtao Bay along the spectacular west coast, making it a perfect escape for couples and families.</p>
-              <a class="banner-cta" href="best-western-premier-bangtao.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>X10 Khaolak Resort</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★ +</span>
-              <h3>X10 Khaolak Resort</h3>
-              <p class="banner-meta">Khao Lak</p>
-              <p>Set within a peaceful tropical landscape and lush gardens, the resort offers direct access to 190m of tranquil Khao Lak beachfront.</p>
-              <a class="banner-cta" href="x10-khaolak-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Khaolak Merlin Resort</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★</span>
-              <h3>Khaolak Merlin Resort</h3>
-              <p class="banner-meta">Khao Lak</p>
-              <p>Set within a peaceful tropical landscape and lush gardens, the resort offers direct access to 190m of tranquil Khao Lak beachfront.</p>
-              <a class="banner-cta" href="khaolak-merlin-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Chaweng Regent Beach Resort</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★</span>
-              <h3>Chaweng Regent Beach Resort</h3>
-              <p class="banner-meta">Koh Samui · Chaweng</p>
-              <p>Enjoy a taste of tropical living with sweeping ocean views at this stunning beachfront resort on Chaweng Beach.</p>
-              <a class="banner-cta" href="chaweng-regent-beach-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Melati Beach Resort</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★★</span>
-              <h3>Melati Beach Resort</h3>
-              <p class="banner-meta">Koh Samui · Thongson Bay</p>
-              <p>Melati Beach Resort &amp; Spa is a serene beachfront retreat nestled on a quiet stretch of Thongson Bay in Koh Samui.</p>
-              <a class="banner-cta" href="melati-beach-resort.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Island Escape by Burasari</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★★</span>
-              <h3>Island Escape by Burasari</h3>
-              <p class="banner-meta">Coconut Island</p>
-              <p>Escape to this secluded paradise, where stylish rooms and private villas offer the perfect tropical retreat.</p>
-              <a class="banner-cta" href="island-escape-by-burasari.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Barcelo Coconut Island</span></div>
-            <div class="banner-panel">
-              <span class="card-stars">★★★★★</span>
-              <h3>Barcelo Coconut Island</h3>
-              <p class="banner-meta">Coconut Island</p>
-              <p>Set on the idyllic Coconut Island just off Phuket's east coast, offering a blend of luxury and laid-back island living.</p>
-              <a class="banner-cta" href="barcelo-coconut-island.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>Elephant Hills</span></div>
-            <div class="banner-panel">
-              
-              <h3>Elephant Hills</h3>
-              <p class="banner-meta">Khao Sok</p>
-              <p>Experience Thailand's first luxury tented jungle camp, where an African-style safari meets the beauty of the Thai rainforest.</p>
-              <a class="banner-cta" href="elephant-hills.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-          <article class="banner-slide">
-            <div class="banner-img">Banner Image<span>The Bush Camp</span></div>
-            <div class="banner-panel">
-              
-              <h3>The Bush Camp</h3>
-              <p class="banner-meta">Chiang Mai</p>
-              <p>An authentic safari-style retreat set in the lush countryside of Chiang Mai, offering a unique glamping experience close to nature.</p>
-              <a class="banner-cta" href="the-bush-camp.html">View Hotel &amp; Video &rarr;</a>
-            </div>
-          </article>
-        </div>
-      </div>
-      <button class="banner-nav banner-nav--prev" type="button" aria-label="Previous featured property">‹</button>
-      <button class="banner-nav banner-nav--next" type="button" aria-label="Next featured property">›</button>
-      <div class="banner-dots"></div>
-    </div>
+<section class="spread spread--map" id="contents" data-section="Contents" data-pages="2–3">
+  <div class="page page--map" id="map">
+    <!-- EDIT: illustrated map of Thailand -->
+    <img class="map-grid" src="img/home/map-grid.webp" alt="" aria-hidden="true">
+    <h2 class="map-title"><span>Map of</span> Thailand</h2>
+    <img class="map-art" src="img/home/thailand-map.webp" alt="Illustrated map of Thailand with Chiang Mai, Bangkok, Pattaya, Koh Samui, Krabi and Phuket">
+    <footer class="folio folio--l"><span class="folio-n">2</span><span>Map of Thailand</span></footer>
+  </div>
+  <div class="page page--text page--contents">
+    <h2 class="page-title">Contents</h2>
+    <ol class="toc">
+      <li><a href="#welcome"><span class="toc-name">Welcome to Thailand</span><span class="toc-count"></span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">4</span></a></li>
+      <li><a href="#kbyg"><span class="toc-name">Know before you go</span><span class="toc-count"></span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">5</span></a></li>
+      <li><a href="#picks"><span class="toc-name">Our featured hotels</span><span class="toc-count"></span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">6</span></a></li>
+      <li><a href="#koh-yao"><span class="toc-name">Koh Yao</span><span class="toc-count">2 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">8</span></a></li><li><a href="#phuket"><span class="toc-name">Phuket</span><span class="toc-count">19 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">10</span></a></li><li><a href="#bangkok"><span class="toc-name">Bangkok</span><span class="toc-count">4 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">16</span></a></li><li><a href="#koh-samui"><span class="toc-name">Koh Samui</span><span class="toc-count">4 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">18</span></a></li><li><a href="#krabi"><span class="toc-name">Krabi</span><span class="toc-count">3 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">20</span></a></li><li><a href="#phi-phi-island"><span class="toc-name">Phi Phi Island</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">22</span></a></li><li><a href="#koh-lanta"><span class="toc-name">Koh Lanta</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">24</span></a></li><li><a href="#khao-lak"><span class="toc-name">Khao Lak</span><span class="toc-count">3 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">26</span></a></li><li><a href="#coconut-island"><span class="toc-name">Coconut Island</span><span class="toc-count">2 hotels</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">28</span></a></li><li><a href="#samet-nangshe"><span class="toc-name">Samet Nangshe</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">30</span></a></li><li><a href="#khao-sok"><span class="toc-name">Khao Sok</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">32</span></a></li><li><a href="#chiang-mai"><span class="toc-name">Chiang Mai</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">34</span></a></li><li><a href="#pattaya"><span class="toc-name">Pattaya</span><span class="toc-count">1 hotel</span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">36</span></a></li>
+      <li><a href="#why"><span class="toc-name">Why travel with Thompsons</span><span class="toc-count"></span><span class="toc-lead" aria-hidden="true"></span><span class="toc-page">38</span></a></li>
+    </ol>
+    <footer class="folio folio--r"><span>Thailand, Contents</span><span class="folio-n">3</span></footer>
   </div>
 </section>
-
-<section class="section">
-  <div class="container">
-    <div class="center" style="margin-bottom:44px;">
-      <span class="eyebrow">Where To Stay</span>
-      <h2>Thirteen Destinations, Hand-Picked Hotels</h2>
-      <p class="lede">A selection from each region — follow through to any destination for the full list of properties.</p>
+<section class="spread spread--welcome" id="welcome" data-section="Welcome to Thailand" data-pages="4–5">
+  <div class="page page--welcome">
+    <!-- EDIT: welcome photo and copy -->
+    <img class="welcome-img" src="img/home/welcome-doi-inthanon.webp" alt="The royal pagodas of Doi Inthanon National Park at sunrise, Chiang Mai">
+    <div class="welcome-copy">
+      <p class="welcome-k">Sawasdee</p>
+      <h2 class="welcome-title">Welcome to Thailand</h2>
+      <p class="lead">Thailand offers a wealth of experiences, from ancient temples and bustling markets to pristine beaches and some of the best food in the world.</p>
+      <p>With Thompsons Holidays, booking your Thailand holiday is hassle-free, with every detail taken care of. Whether you're after a romantic getaway, a family holiday or a solo adventure, we tailor your trip to you.</p>
     </div>
-
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Koh Yao</h3>
-        <span class="meta">2 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="treehouse-villas-koh-yao.html">
-          <div class="post-img-wrap">
-            <div class="card-img" style="background-image:url('img/treehouse-villas-koh-yao/villas-exterior.jpg');"></div>
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Treehouse Villas Koh Yao</h3>
-            <p>Designed to blend seamlessly with its natural surroundings, this luxurious resort overlooks the beach and nestles into the lush…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="paradise-koh-yao.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/paradise-koh-yao/main-pool.jpg" alt="Infinity pool at Paradise Koh Yao" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Paradise Koh Yao</h3>
-            <p>A scenic speedboat journey from Phuket brings you to this boutique island retreat on the tranquil shores of Koh Yao Noi…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="koh-yao.html#sightseeing">
-          <img src="img/generic/samet-nangshe-stairs.jpg" alt="Sightseeing in Koh Yao" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Koh Yao</h3>
-            <span class="sightcover-cta">Things to do in Koh Yao →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="koh-yao.html" class="btn btn-quiet">View All 2 Properties in Koh Yao</a>
-      </div>
+    <footer class="folio folio--l"><span class="folio-n">4</span><span>Welcome to Thailand</span></footer>
+  </div>
+  <div class="page page--kbyg" id="kbyg">
+    <h2 class="page-title">Know before you go</h2>
+    <p class="kbyg-intro">A few essentials to help you plan your trip.</p>
+    <!-- EDIT: know before you go -->
+    <div class="kcards"><div class="kcard kcard--navy">
+        <span class="kcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9.5L5.5 17.5v-3H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z"/><path d="M17 9h2.5a2 2 0 0 1 2 2v5.5a2 2 0 0 1-2 2H19v2.5l-3.2-2.5H12a2 2 0 0 1-1.8-1.1"/><path d="M6 9.5h7M6 12h4.5"/></svg></span>
+        <h3>Language</h3><p>Thai is the official language. English is widely spoken in hotels, restaurants and tourist areas.</p>
+      </div><div class="kcard kcard--cyan">
+        <span class="kcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M5.5 9.5v5M18.5 9.5v5"/></svg></span>
+        <h3>Currency</h3><p>Thai Baht (THB). Visa, Mastercard and Amex are widely accepted, and ATMs are easy to find.</p>
+      </div><div class="kcard kcard--cyan">
+        <span class="kcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.6 2.1"/></svg></span>
+        <h3>Time zone</h3><p>Thailand is 5 hours ahead of South Africa, so plan an easy first day to settle in.</p>
+      </div><div class="kcard kcard--navy">
+        <span class="kcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="3"/><path d="M8.5 2.5v1.4M2.5 8.5h1.4M4.3 4.3l1 1M12.7 4.3l-1 1"/><path d="M9.5 20.5h8.3a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-9.7 1.4 2.9 2.9 0 0 0 1 5.8z"/></svg></span>
+        <h3>Weather</h3><p>Hot season March to May, monsoon June to October and cool season November to February.</p>
+      </div></div>
+    <div class="kbyg-photos">
+      <img src="img/home/kbyg-longtails-beach.webp" alt="Longtail boats moored off a white-sand beach" loading="lazy">
+      <img src="img/home/kbyg-buddha-sunset.webp" alt="Buddha statues reflected at sunset in southern Thailand" loading="lazy">
     </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Phuket</h3>
-        <span class="meta">19 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="rcar" data-rcar>
-        <div class="rcar-viewport">
-          <div class="rcar-track">
-        <a class="card" href="oceanfront-beach-resort-spa-patong.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/oceanfront-beach-resort-spa-patong/oceanfront-beach-resort-bar-1.webp" alt="Beach bar with sea views at Oceanfront Beach Resort at Oceanfront Beach Resort &amp; Spa" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Oceanfront Beach Resort &amp; Spa</h3>
-            <p>This luxury resort is perfectly located at the quiet end of Patong Beach, offering a peaceful retreat while still being close…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="amari-phuket.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/amari-phuket/3-amari-phuket-bird-eye-view.webp" alt="Aerial view of Amari Phuket above the bay at Amari Phuket" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Amari Phuket</h3>
-            <p>Be captivated by the vibrant décor of the rooms, the garden restaurant and the award-winning spa. This tranquil oasis is…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="seaview-patong-hotel.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/seaview-patong-hotel/seaview-patong-beach-longtail.webp" alt="Hotel seen from the beach with a longtail boat moored offshore at Seaview Patong Hotel" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Seaview Patong Hotel</h3>
-            <p>The Seaview Patong Hotel is a charming beachfront retreat in the heart of Patong. Perfectly located, it offers easy access to…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="phuket-graceland-resort-spa.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/phuket-graceland-resort-spa/graceland-aerial-beachfront.webp" alt="Aerial view of the resort along Patong Beach at Phuket Graceland Resort &amp; Spa" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Phuket Graceland Resort &amp; Spa</h3>
-            <p>The Phuket Graceland Resort is a luxurious beachfront property set along the stunning shores of Patong Beach. Whether you are…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="the-kee-resort-spa.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="Open-air lobby with gilded lantern sculptures at The Kee Resort &amp; Spa" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>The Kee Resort &amp; Spa</h3>
-            <p>Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="sunset-beach-resort-patong.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/sunset-beach-resort-patong/sunset-hero-pool.webp" alt="Lagoon pool and waterfall at Sunset Beach Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★</span>
-            <h3>Sunset Beach Resort</h3>
-            <p>This affordable hotel is located in the quieter beachfront area of Patong, offering the perfect balance of relaxation and…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="centara-grand-beach-resort-phuket.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/centara-grand-beach-resort-phuket/cgbr-hero-lawn.webp" alt="The Lawn overlooking Karon Beach at Centara Grand Beach Resort Phuket" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Centara Grand Beach Resort Phuket</h3>
-            <p>Centara Grand Beach Resort Phuket in Karon is a luxurious beachfront retreat set along the pristine sands of Karon Beach…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="andaman-seaview-hotel-karon.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/andaman-seaview-hotel-karon/andaman-seaview-hero.webp" alt="Pool courtyard framed by palms at Andaman Seaview Hotel" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Andaman Seaview Hotel</h3>
-            <p>The 4-star Andaman Seaview Hotel in Karon offers a relaxed beachfront escape just steps from the soft sands of Karon Beach…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="centara-karon-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/centara-karon-resort/ckr-hero-pool.webp" alt="Main pool and garden wing at Centara Karon Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Centara Karon Resort</h3>
-            <p>Centara Karon Resort in Karon offers a vibrant tropical escape set just moments from Karon Beach. Surrounded by lush gardens…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="the-shore-katathani.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/the-shore-katathani/shore-hero-main-pool.webp" alt="Main infinity pool from above at The Shore at Katathani" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>The Shore at Katathani</h3>
-            <p>The Shore at Katathani in Kata is an exclusive adults-only beachfront retreat offering luxurious pool villas overlooking the…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="katathani-beach-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/katathani-beach-resort/katathani-hero-resort.webp" alt="Resort and Kata Noi Beach from the air at Katathani Beach Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Katathani Beach Resort</h3>
-            <p>A 5-star beachfront resort on Kata Noi Beach in Phuket.</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="centara-kata-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/centara-kata-resort/ckt-hero-emerald-pool.webp" alt="Emerald pool with water slide at Centara Kata Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Centara Kata Resort</h3>
-            <p>This family-friendly resort is just a short stroll from the long beach and warm waters, with a convenient shuttle service…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="kata-palm-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/kata-palm-resort/kata-palm-pool-bar-2.webp" alt="Swim-up pool bar in tropical gardens at Kata Palm Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Kata Palm Resort</h3>
-            <p>The Kata Palm Resort is a family-friendly retreat set within lush tropical gardens. Facilities include a fitness centre, spa…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="ozo-phuket.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/ozo-phuket/ozo-hero-pool.webp" alt="Main pool and splash park at OZO Phuket" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>OZO Phuket</h3>
-            <p>OZO Phuket is centrally located, offering easy access to the many vibrant attractions and facilities of this lively beach…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="kata-sea-breeze-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/kata-sea-breeze-resort/ksb-hero-pool.webp" alt="Pool courtyard at sunset at Kata Sea Breeze Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★</span>
-            <h3>Kata Sea Breeze Resort</h3>
-            <p>Kata Sea Breeze is located in the heart of Kata Beach, making it an ideal choice for travellers seeking a relaxing and…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="rawai-palm-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/rawai-palm-resort/rawai-hero-pool.webp" alt="Swimming pool and sundeck at Rawai Palm Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Rawai Palm Resort</h3>
-            <p>Blending traditional and contemporary architecture, this hotel is located just 200m from the beach and five minutes from…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="saii-laguna-phuket.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/saii-laguna-phuket/saii-hero-aerial.webp" alt="Resort and Bangtao Beach from the air at SAii Laguna Phuket" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>SAii Laguna Phuket</h3>
-            <p>SAii Laguna Phuket in Bangtao is a contemporary beachfront resort set along the soft sands of Bangtao Beach, offering relaxed…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="sunwing-bangtao.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/sunwing-bangtao/sunwing-hero-aerial.webp" alt="Resort and Bangtao Beach from the air at Sunwing Bangtao" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Sunwing Bangtao</h3>
-            <p>Sunwing Bangtao is a vibrant, family-friendly resort just steps from Bangtao Beach, designed with spacious studios and suites…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="best-western-premier-bangtao.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/best-western-premier-bangtao/bwp-bangtao-hero.webp" alt="Resort pool and sundeck at Best Western Premier Bangtao" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Best Western Premier Bangtao</h3>
-            <p>The resort is ideally situated on the white sandy beach of Bangtao Bay along the spectacular west coast, making it a perfect…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="phuket.html#sightseeing">
-          <img src="img/generic/big-buddha.jpg" alt="Sightseeing in Phuket" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Phuket</h3>
-            <span class="sightcover-cta">Things to do in Phuket →</span>
-          </div>
-        </a>
-          </div>
-        </div>
-        <button class="rcar-nav rcar-nav--prev" type="button" aria-label="Previous properties">‹</button>
-        <button class="rcar-nav rcar-nav--next" type="button" aria-label="Next properties">›</button>
-      </div>
-      <div class="region-actions">
-        <a href="phuket.html" class="btn btn-quiet">View All 19 Properties in Phuket</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Bangkok</h3>
-        <span class="meta">4 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="rcar" data-rcar>
-        <div class="rcar-viewport">
-          <div class="rcar-track">
-        <a class="card" href="landmark-bangkok-hotel.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/landmark-bangkok-hotel/landmark-hero.webp" alt="The Landmark Bangkok on Sukhumvit" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Landmark Bangkok Hotel</h3>
-            <p>The luxurious Landmark Bangkok is an elegant retreat on vibrant Sukhumvit Road, with easy access to the BTS Skytrain, museums…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="amari-bangkok.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/amari-bangkok/amari-bangkok-pool-overview.jpg" alt="Overhead view of the free-form pools and sundeck at Amari Bangkok" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Amari Bangkok</h3>
-            <p>Located in the heart of Bangkok&#x27;s vibrant shopping and business district, Amari Bangkok is a stylish 5-star hotel offering…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="graph-hotel-bangkok.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/graph-hotel-bangkok/graph-hero.webp" alt="Design-led interiors at Graph Hotel Bangkok" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>The Graph Hotel Bangkok</h3>
-            <p>Located in the heart of vibrant Bangkok, The Graph Hotel is an ideal base for both business and leisure travellers. The MRT…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="century-park-hotel.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/century-park-hotel/century-park-hero.webp" alt="Rooftop pool at Century Park Hotel" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Century Park Hotel</h3>
-            <p>Enjoy a warm welcome and friendly hospitality at this centrally located Bangkok hotel, perfectly positioned for shopping and…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="bangkok.html#sightseeing">
-          <img src="img/generic/wat-arun.jpg" alt="Sightseeing in Bangkok" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Bangkok</h3>
-            <span class="sightcover-cta">Things to do in Bangkok →</span>
-          </div>
-        </a>
-          </div>
-        </div>
-        <button class="rcar-nav rcar-nav--prev" type="button" aria-label="Previous properties">‹</button>
-        <button class="rcar-nav rcar-nav--next" type="button" aria-label="Next properties">›</button>
-      </div>
-      <div class="region-actions">
-        <a href="bangkok.html" class="btn btn-quiet">View All 4 Properties in Bangkok</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Koh Samui</h3>
-        <span class="meta">4 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="rcar" data-rcar>
-        <div class="rcar-viewport">
-          <div class="rcar-track">
-        <a class="card" href="amari-koh-samui.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/amari-koh-samui/amari-koh-samui-beach-1-1.webp" alt="Beachfront at Amari Koh Samui at Amari Koh Samui" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Amari Koh Samui</h3>
-            <p>Amari Koh Samui is a contemporary beachfront resort set along the tranquil shores of Chaweng Beach, offering a relaxed island…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="melati-beach-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/melati-beach-resort/melati-hero.webp" alt="Bay views at Melati Beach Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Melati Beach Resort &amp; Spa</h3>
-            <p>Melati Beach Resort &amp; Spa is a serene beachfront retreat nestled on a quiet stretch of Thongson Bay in Koh Samui. Blending…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="chaba-cabana-beach-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/chaba-cabana-beach-resort/chaba-cabana-hero.webp" alt="Pool and gardens at Chaba Cabana Beach Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Chaba Cabana Beach Resort</h3>
-            <p>Perfectly positioned at the peaceful northern end of Chaweng Beach, this charming retreat is just minutes from shopping…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="chaweng-regent-beach-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/chaweng-regent-beach-resort/chaweng-regent-beach-pool.webp" alt="Beachfront pool at Chaweng Regent" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Chaweng Regent Beach Resort</h3>
-            <p>Enjoy a taste of tropical living with sweeping ocean views at this stunning beachfront resort on Chaweng Beach. Vibrant…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="koh-samui.html#sightseeing">
-          <img src="img/generic/beach-relax.jpg" alt="Sightseeing in Koh Samui" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Koh Samui</h3>
-            <span class="sightcover-cta">Things to do in Koh Samui →</span>
-          </div>
-        </a>
-          </div>
-        </div>
-        <button class="rcar-nav rcar-nav--prev" type="button" aria-label="Previous properties">‹</button>
-        <button class="rcar-nav rcar-nav--next" type="button" aria-label="Next properties">›</button>
-      </div>
-      <div class="region-actions">
-        <a href="koh-samui.html" class="btn btn-quiet">View All 4 Properties in Koh Samui</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Krabi</h3>
-        <span class="meta">3 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="rcar" data-rcar>
-        <div class="rcar-viewport">
-          <div class="rcar-track">
-        <a class="card" href="cha-da-thai-village-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/cha-da-thai-village-resort/chada-thai-village-pool-1.webp" alt="Pool and gardens at Cha Da Thai Village Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Cha Da Thai Village Resort</h3>
-            <p>Designed in a traditional Thai style, the resort features beautiful architecture and lush tropical gardens that create a serene…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="krabi-la-playa-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/krabi-la-playa-resort/la-playa-pool.webp" alt="Main pool at Krabi La Playa Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Krabi La Playa Resort</h3>
-            <p>Set within two acres of exquisite gardens, this resort features unique swimming pools, whirlpools and poolside salas for…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="krabi-chada-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/krabi-chada-resort/krabi-chada-pool-access-1.webp" alt="Pool access rooms at Krabi Chada Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★</span>
-            <h3>Krabi Chada Resort</h3>
-            <p>Located on Ao-Nang mountain with stunning views over the tranquil Andaman sea, this Oriental-style hotel is just 20…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="krabi.html#sightseeing">
-          <img src="img/generic/railay-longtail.jpg" alt="Sightseeing in Krabi" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Krabi</h3>
-            <span class="sightcover-cta">Things to do in Krabi →</span>
-          </div>
-        </a>
-          </div>
-        </div>
-        <button class="rcar-nav rcar-nav--prev" type="button" aria-label="Previous properties">‹</button>
-        <button class="rcar-nav rcar-nav--next" type="button" aria-label="Next properties">›</button>
-      </div>
-      <div class="region-actions">
-        <a href="krabi.html" class="btn btn-quiet">View All 3 Properties in Krabi</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Phi Phi Island</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="saii-phi-phi-island-village.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/saii-phi-phi-island-village/saii-phiphi-beach-aerial.webp" alt="Beach and pool at SAii Phi Phi Island Village" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>SAii Phi Phi Island Village</h3>
-            <p>This dream-like resort is set directly on the beach, overlooking the clear turquoise waters of the warm Andaman Sea…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="phi-phi-island.html#sightseeing">
-          <img src="img/generic/maya-bay.jpg" alt="Sightseeing in Phi Phi Island" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Phi Phi Island</h3>
-            <span class="sightcover-cta">Things to do in Phi Phi Island →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="phi-phi-island.html" class="btn btn-quiet">View All 1 Property in Phi Phi Island</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Koh Lanta</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="chada-lanta-beach-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/chada-lanta-beach-resort/chada-lanta-hero.webp" alt="Chada Lanta Beach Resort on Koh Lanta" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Chada Lanta Beach Resort</h3>
-            <p>Enjoy a warm welcome at this exotic, modern resort on Lanta Island. Drift through the expansive lagoon-style pool and pause at…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="koh-lanta.html#sightseeing">
-          <img src="img/generic/longtail-boats.jpg" alt="Sightseeing in Koh Lanta" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Koh Lanta</h3>
-            <span class="sightcover-cta">Things to do in Koh Lanta →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="koh-lanta.html" class="btn btn-quiet">View All 1 Property in Koh Lanta</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Khao Lak</h3>
-        <span class="meta">3 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="rcar" data-rcar>
-        <div class="rcar-viewport">
-          <div class="rcar-track">
-        <a class="card" href="mai-khaolak-beach-resort-spa.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/mai-khaolak-beach-resort-spa/mai-khaolak-hero.webp" alt="Lagoon pools at Mai Khaolak Beach Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Mai Khaolak Beach Resort &amp; Spa</h3>
-            <p>The elegant Mai Khao Lak Beach Resort is set on a pristine beach overlooking the Andaman Sea. Separate family and adult wings…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="x10-khaolak-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/x10-khaolak-resort/x10-hero.webp" alt="Pools and water park at X10 Khaolak Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>X10 Khaolak Resort</h3>
-            <p>Set within a peaceful tropical landscape and lush gardens, the resort offers direct access to 190m of tranquil Khao Lak…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="khaolak-merlin-resort.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/khaolak-merlin-resort/merlin-hero.webp" alt="Beachfront lawns at Khaolak Merlin Resort" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Khaolak Merlin Resort</h3>
-            <p>Set within a peaceful tropical landscape and lush gardens, the resort offers direct access to 190m of tranquil Khao Lak…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="khao-lak.html#sightseeing">
-          <img src="img/generic/khaolak-beach.jpg" alt="Sightseeing in Khao Lak" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Khao Lak</h3>
-            <span class="sightcover-cta">Things to do in Khao Lak →</span>
-          </div>
-        </a>
-          </div>
-        </div>
-        <button class="rcar-nav rcar-nav--prev" type="button" aria-label="Previous properties">‹</button>
-        <button class="rcar-nav rcar-nav--next" type="button" aria-label="Next properties">›</button>
-      </div>
-      <div class="region-actions">
-        <a href="khao-lak.html" class="btn btn-quiet">View All 3 Properties in Khao Lak</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Coconut Island</h3>
-        <span class="meta">2 properties · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="island-escape-by-burasari.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/island-escape-by-burasari/island-escape-aerial-1.webp" alt="Aerial view of Island Escape by Burasari" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Island Escape by Burasari</h3>
-            <p>Escape to this secluded paradise, where stylish rooms and private villas offer the perfect tropical retreat. Unwind with a spa…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card" href="barcelo-coconut-island.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/barcelo-coconut-island/barcelo-hero.webp" alt="Pool villas at Barcelo Coconut Island" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★★</span>
-            <h3>Barcelo Coconut Island</h3>
-            <p>Set on the idyllic Coconut Island just off Phuket&#x27;s east coast, offering a blend of luxury and laid-back island living…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="coconut-island.html#sightseeing">
-          <img src="img/generic/phiphi-lagoon.jpg" alt="Sightseeing in Coconut Island" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Coconut Island</h3>
-            <span class="sightcover-cta">Things to do in Coconut Island →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="coconut-island.html" class="btn btn-quiet">View All 2 Properties in Coconut Island</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Samet Nangshe</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="beyond-skywalk-nangshi.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/beyond-skywalk-nangshi/beyond-skywalk-hero.webp" alt="Pool above Phang Nga Bay at Beyond Skywalk Nangshi" loading="lazy">
-          </div>
-          <div class="card-body">
-            <span class="card-stars">★★★★</span>
-            <h3>Beyond Skywalk Nangshi</h3>
-            <p>A breathtaking hillside retreat overlooking Phang Nga Bay, famous for its iconic glass skywalk and sweeping ocean views. This…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="samet-nangshe.html#sightseeing">
-          <img src="img/generic/samet-nangshe-stairs.jpg" alt="Sightseeing in Samet Nangshe" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Samet Nangshe</h3>
-            <span class="sightcover-cta">Things to do in Samet Nangshe →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="samet-nangshe.html" class="btn btn-quiet">View All 1 Property in Samet Nangshe</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Khao Sok</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="elephant-hills.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/elephant-hills/elephant-hills-camp-1.webp" alt="Rainforest camp at Elephant Hills" loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>Elephant Hills</h3>
-            <p>Experience Thailand&#x27;s first luxury tented jungle camp, where an African-style safari meets the beauty of the Thai…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="khao-sok.html#sightseeing">
-          <img src="img/generic/rice-terraces.jpg" alt="Sightseeing in Khao Sok" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Khao Sok</h3>
-            <span class="sightcover-cta">Things to do in Khao Sok →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="khao-sok.html" class="btn btn-quiet">View All 1 Property in Khao Sok</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Chiang Mai</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="the-bush-camp.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/the-bush-camp/bush-camp-hero.jpg" alt="Safari tents at The Bush Camp" loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>The Bush Camp</h3>
-            <p>An authentic safari-style retreat set in the lush countryside of Chiang Mai, offering a unique glamping experience close to…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="chiang-mai.html#sightseeing">
-          <img src="img/generic/umbrella-festival.jpg" alt="Sightseeing in Chiang Mai" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Chiang Mai</h3>
-            <span class="sightcover-cta">Things to do in Chiang Mai →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="chiang-mai.html" class="btn btn-quiet">View All 1 Property in Chiang Mai</a>
-      </div>
-    </div>
-    <div class="region-section">
-      <div class="region-section-head">
-        <h3>Pattaya</h3>
-        <span class="meta">1 property · sorted by star grading · plus what to see</span>
-      </div>
-      <div class="grid grid-3">
-        <a class="card" href="hard-rock-hotel-pattaya.html">
-          <div class="post-img-wrap">
-            <img class="card-img" src="img/hard-rock-hotel-pattaya/hard-rock-hero.webp" alt="Beachfront pool at Hard Rock Hotel Pattaya" loading="lazy">
-          </div>
-          <div class="card-body">
-            <h3>Hard Rock Hotel Pattaya</h3>
-            <p>A vibrant beachfront hotel in the heart of Pattaya, combining bold rock &#x27;n&#x27; roll style with modern comfort. Enjoy…</p>
-            <span class="card-link">View Hotel &amp; Video →</span>
-          </div>
-        </a>
-        <a class="card card--sightcover" href="pattaya.html#sightseeing">
-          <img src="img/generic/rocky-cove.jpg" alt="Sightseeing in Pattaya" loading="lazy">
-          <div class="sightcover-body">
-            <span class="sightcover-kicker">Sightseeing</span>
-            <h3>What to See in Pattaya</h3>
-            <span class="sightcover-cta">Things to do in Pattaya →</span>
-          </div>
-        </a>
-      </div>
-      <div class="region-actions">
-        <a href="pattaya.html" class="btn btn-quiet">View All 1 Property in Pattaya</a>
-      </div>
-    </div>
+    <footer class="folio folio--r"><span>Thailand, Know before you go</span><span class="folio-n">5</span></footer>
   </div>
 </section>
-
-<section class="panel-row">
-  <div class="panel panel--navy">
-    <span class="eyebrow" style="color:#7EE3FA;">Why Thailand With Thompsons?</span>
-    <h2>The Land of Smiles, Made Effortless</h2>
-    <p>Thailand offers a wealth of experiences — from exploring ancient temples and bustling markets to lounging on pristine beaches and indulging in delicious Thai cuisine. With Thompsons Holidays, booking your Thailand adventure is hassle-free, with every detail taken care of.</p>
-    <p style="margin-top:14px;">Whether you're after a romantic getaway, a family holiday or a solo adventure, we tailor your trip to your every need.</p>
+<section class="spread spread--feat" id="picks" data-section="Featured hotels" data-pages="6–7" aria-roledescription="carousel" aria-label="Featured hotels">
+  <!-- EDIT: featured hotels, one full-spread photo each -->
+  <div class="feat" data-picks>
+    <article class="pick feat-slide" data-i="0" aria-roledescription="slide" aria-label="1 of 13">
+      <img class="feat-img" src="img/centara-grand-beach-resort-phuket/cgbr-drone-01.webp" alt="Centara Grand Beach Resort Phuket" loading="eager">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Centara Grand Beach Resort Phuket</h3>
+        <p class="feat-meta">★★★★★ · Karon, Phuket</p>
+      </div>
+      <div class="feat-copy">
+        <p>Centara Grand Beach Resort Phuket in Karon is a luxurious beachfront retreat set along the pristine sands of Karon Beach, framed by lush green hills. The resort offers elegant accommodation, a spectacular water park-style pool area, spa, fitness centre and a variety of dining options.</p>
+        <a class="pill-link" href="centara-grand-beach-resort-phuket.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="1" hidden aria-roledescription="slide" aria-label="2 of 13">
+      <img class="feat-img" src="img/kata-sea-breeze-resort/ksb-sea-shell-pool.webp" alt="Kata Sea Breeze Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Kata Sea Breeze Resort</h3>
+        <p class="feat-meta">★★★+ · Kata, Phuket</p>
+      </div>
+      <div class="feat-copy">
+        <p>Kata Sea Breeze is located in the heart of Kata Beach, making it an ideal choice for travellers seeking a relaxing and comfortable getaway. With a wide range of facilities and amenities, it offers everything you need for a memorable and enjoyable stay.</p>
+        <a class="pill-link" href="kata-sea-breeze-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="2" hidden aria-roledescription="slide" aria-label="3 of 13">
+      <img class="feat-img" src="img/katathani-beach-resort/katathani-andaman-pool.webp" alt="Katathani Phuket Beach Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Katathani Phuket Beach Resort</h3>
+        <p class="feat-meta">★★★★★ · Kata, Phuket</p>
+      </div>
+      <div class="feat-copy">
+        <p>Katathani Phuket Beach Resort is a sprawling 5-star beachfront retreat on Kata Noi Beach, offering a choice of rooms, suites and pool villas set across landscaped gardens. Guests can enjoy multiple swimming pools, a spa and a wide range of dining options, making it an ideal base for families and couples alike.</p>
+        <a class="pill-link" href="katathani-beach-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="3" hidden aria-roledescription="slide" aria-label="4 of 13">
+      <img class="feat-img" src="img/sunwing-bangtao/sunwing-aerial-012.webp" alt="Sunwing Bangtao Beach Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Sunwing Bangtao Beach Resort</h3>
+        <p class="feat-meta">★★★★ · Bangtao, Phuket</p>
+      </div>
+      <div class="feat-copy">
+        <p>Sunwing Bangtao Beach Resort is a vibrant, family-friendly resort just steps from Bangtao Beach, designed with spacious studios and suites that cater perfectly to couples and families.</p>
+        <a class="pill-link" href="sunwing-bangtao.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="4" hidden aria-roledescription="slide" aria-label="5 of 13">
+      <img class="feat-img" src="img/best-western-premier-bangtao/bwp-bangtao-beach-1.webp" alt="Best Western Premier Bangtao Beach Resort &amp; Spa" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Best Western Premier Bangtao Beach Resort &amp; Spa</h3>
+        <p class="feat-meta">★★★★ · Bangtao, Phuket</p>
+      </div>
+      <div class="feat-copy">
+        <p>The resort is ideally situated on the white sandy beach of Bangtao Bay along the spectacular west coast, making it a perfect escape for couples and families. Relax on the beach or beside swimming pools set within tropical gardens.</p>
+        <a class="pill-link" href="best-western-premier-bangtao.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="5" hidden aria-roledescription="slide" aria-label="6 of 13">
+      <img class="feat-img" src="img/x10-khaolak-resort/x10-pool-family-wing.webp" alt="X10 Khaolak Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">X10 Khaolak Resort</h3>
+        <p class="feat-meta">★★★★+ · Khao Lak</p>
+      </div>
+      <div class="feat-copy">
+        <p>X10 Khaolak Resort sits right on the beach in Khao Lak, a short walk from the shops and restaurants of the town centre.</p>
+        <a class="pill-link" href="x10-khaolak-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="6" hidden aria-roledescription="slide" aria-label="7 of 13">
+      <img class="feat-img" src="img/khaolak-merlin-resort/merlin-beachfront.webp" alt="Khaolak Merlin Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Khaolak Merlin Resort</h3>
+        <p class="feat-meta">★★★★ · Khao Lak</p>
+      </div>
+      <div class="feat-copy">
+        <p>A spectacular cascading pool is nestled within the serene surroundings, while activities including a fitness centre, tennis and nature walks ensure plenty of opportunities to stay active and energised.</p>
+        <a class="pill-link" href="khaolak-merlin-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="7" hidden aria-roledescription="slide" aria-label="8 of 13">
+      <img class="feat-img" src="img/chaweng-regent-beach-resort/chaweng-regent-beach-pool.webp" alt="Chaweng Regent Beach Resort" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Chaweng Regent Beach Resort</h3>
+        <p class="feat-meta">★★★★+ · Chaweng Beach, Koh Samui</p>
+      </div>
+      <div class="feat-copy">
+        <p>Enjoy a taste of tropical living with sweeping ocean views at this stunning beachfront resort on Chaweng Beach. Vibrant entertainment venues, restaurants and shopping are all within walking distance, offering convenience and variety. Experience the perfect blend of luxury and comfort.</p>
+        <a class="pill-link" href="chaweng-regent-beach-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="8" hidden aria-roledescription="slide" aria-label="9 of 13">
+      <img class="feat-img" src="img/melati-beach-resort/melati-view-1.webp" alt="Melati Beach Resort &amp; Spa" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Melati Beach Resort &amp; Spa</h3>
+        <p class="feat-meta">★★★★★ · Thongson Bay, Koh Samui</p>
+      </div>
+      <div class="feat-copy">
+        <p>Melati Beach Resort &amp; Spa is a serene beachfront retreat nestled on a quiet stretch of Thongson Bay in Koh Samui. Blending traditional Thai design with contemporary luxury, the resort offers elegant rooms, suites and private pool villas surrounded by lush tropical gardens.</p>
+        <a class="pill-link" href="melati-beach-resort.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="9" hidden aria-roledescription="slide" aria-label="10 of 13">
+      <img class="feat-img" src="img/island-escape-by-burasari/island-escape-aerial-1.webp" alt="Island Escape Burasari" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Island Escape Burasari</h3>
+        <p class="feat-meta">★★★★★ · Coconut Island</p>
+      </div>
+      <div class="feat-copy">
+        <p>Escape to this secluded paradise, where stylish rooms and private villas offer the perfect tropical retreat. Unwind with a spa treatment, relax by the pool or sway in a hammock overlooking the adults-only lagoon. While children enjoy the adventure-filled Kids Club, adults can savour sunset drinks from the treetop bar.</p>
+        <a class="pill-link" href="island-escape-by-burasari.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="10" hidden aria-roledescription="slide" aria-label="11 of 13">
+      <img class="feat-img" src="img/barcelo-coconut-island/barcelo-island-view.webp" alt="Barcelo Coconut Island" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Barcelo Coconut Island</h3>
+        <p class="feat-meta">★★★★★ · Coconut Island</p>
+      </div>
+      <div class="feat-copy">
+        <p>Set on the idyllic Coconut Island just off Phuket&#x27;s east coast, offering a blend of luxury and laid-back island living. Surrounded by pristine beaches and lush greenery, the resort features stylish suites and private villas, many with their own pools.</p>
+        <a class="pill-link" href="barcelo-coconut-island.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="11" hidden aria-roledescription="slide" aria-label="12 of 13">
+      <img class="feat-img" src="img/elephant-hills/elephant-hills-drone.webp" alt="Elephant Hills" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">Elephant Hills</h3>
+        <p class="feat-meta">Khao Sok</p>
+      </div>
+      <div class="feat-copy">
+        <p>Experience Thailand&#x27;s first luxury tented jungle camp, where an African-style safari meets the beauty of the Thai rainforest. Elephant Hills offers two unique camps—Elephant Camp and the floating Rainforest Camp—both located in Khao Sok and easily accessible from Phuket, Khao Lak, Krabi and Koh Samui.</p>
+        <a class="pill-link" href="elephant-hills.html">View hotel &amp; video</a>
+      </div>
+    </article>
+    <article class="pick feat-slide" data-i="12" hidden aria-roledescription="slide" aria-label="13 of 13">
+      <img class="feat-img" src="img/the-bush-camp/bush-camp-pool-view.jpg" alt="The Bush Camp" loading="lazy">
+      <div class="feat-title">
+        <p class="feat-eyebrow">Featured hotel</p>
+        <h3 class="feat-name">The Bush Camp</h3>
+        <p class="feat-meta">Chiang Mai</p>
+      </div>
+      <div class="feat-copy">
+        <p>An authentic safari-style retreat set in the lush countryside of Chiang Mai, offering a unique glamping experience close to nature. Stay in stylish tents overlooking rolling hills and enjoy unforgettable encounters with elephants in an ethical, natural environment.</p>
+        <a class="pill-link" href="the-bush-camp.html">View hotel &amp; video</a>
+      </div>
+    </article>
   </div>
-  <div class="panel panel--pink">
-    <span class="eyebrow">Travel With Confidence</span>
-    <h2>A Global Company You Can Trust</h2>
-    <p>With over 45 years of travel experience, you know you're in good hands. Thompsons Holidays is a division of Cullinan Holdings Group — our financial stability is the key to a hassle-free holiday.</p>
-    <h3>Unrivalled Value for Money</h3>
-    <p>As the largest South African tour operator, our unsurpassed buying power ensures you get the best deals.</p>
-    <h3>We Are With You</h3>
-    <p>Our Care Line is your friend in an emergency, wherever your Thailand adventure takes you.</p>
+  <div class="feat-ui">
+    <button class="turn feat-btn" type="button" data-dir="-1" aria-label="Previous featured hotel">&larr;</button>
+    <p class="picks-count" aria-live="polite"><span data-cur>1</span> / 13</p>
+    <button class="turn feat-btn" type="button" data-dir="1" aria-label="Next featured hotel">&rarr;</button>
+  </div>
+  <div class="page page--ghost"><footer class="folio folio--l"><span class="folio-n">6</span><span>Thompsons Holidays</span></footer></div><div class="page page--ghost"><footer class="folio folio--r"><span>Thailand, Featured hotels</span><span class="folio-n">7</span></footer></div>
+</section>
+<section class="spread chapter" id="koh-yao" data-section="Koh Yao" data-pages="8–9">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/destinations/kohyao-hero.webp" alt="Koh Yao, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 1 of 13</p>
+        <h2 class="chap-name">Koh Yao</h2>
+        <p class="photo-standfirst">Two quiet islands in Phang Nga Bay, a speedboat ride from Phuket. Limestone karsts, fishing villages and beaches with room to breathe.</p>
+        <a class="map-link map-link--light chap-link" href="koh-yao.html">Explore Koh Yao</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">8</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="paradise-koh-yao.html">
+        <span class="rcard-img"><img src="img/paradise-koh-yao/main-pool.jpg" alt="Paradise Koh Yao" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Koh Yao Noi</span>
+          <span class="rcard-name">Paradise Koh Yao</span>
+          <span class="rcard-blurb">A scenic speedboat journey from Phuket brings you to this boutique island retreat on the tranquil shores of Koh Yao Noi. Luxurious yet understated suites lead to a secluded beach, while a wide range of land and water activities awaits. Dine beneath the palms by the sea before unwinding to the sounds of live music and evening entertainment.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="treehouse-villas-koh-yao.html">
+        <span class="rcard-img"><img src="img/treehouse-villas-koh-yao/villas-exterior.jpg" alt="Treehouse Villas Koh Yao" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Koh Yao</span>
+          <span class="rcard-name">Treehouse Villas Koh Yao</span>
+          <span class="rcard-blurb">Designed to blend seamlessly with its natural surroundings, this luxurious resort overlooks the beach and nestles into the lush forest. Choose from Hilltop, Beachfront or Treehouse Villas, each offering a unique escape. Enjoy a wide range of excursions, activities, a tranquil spa and exceptional dining throughout your stay.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><a class="explore" href="koh-yao.html">
+        <img src="img/destinations/kohyao-phang-nga-bay-aerial.webp" alt="Koh Yao, Thailand" loading="lazy">
+        <span class="explore-text"><span class="explore-k">Destination guide</span><span class="explore-name">Explore Koh Yao &rarr;</span></span>
+      </a><footer class="folio folio--r"><span>Thailand, Koh Yao</span><span class="folio-n">9</span></footer></div>
+</section>
+<section class="spread chapter" id="phuket" data-section="Phuket" data-pages="10–11">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/phuket-location/phuket-hero-patong-beach.webp" alt="Phuket, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 2 of 13</p>
+        <h2 class="chap-name">Phuket</h2>
+        <p class="photo-standfirst">Thailand&#x27;s largest island, from the energy of Patong to the calmer bays of Kata, Karon and Bangtao on the west coast.</p>
+        <a class="map-link map-link--light chap-link" href="phuket.html">Explore Phuket</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">10</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="sunset-beach-resort-patong.html">
+        <span class="rcard-img"><img src="img/sunset-beach-resort-patong/sunset-hero-pool.webp" alt="Sunset Beach Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★ · Patong</span>
+          <span class="rcard-name">Sunset Beach Resort</span>
+          <span class="rcard-blurb">This affordable hotel is located in the quieter beachfront area of Patong, offering the perfect balance of relaxation and convenience. Enjoy easy access to excellent shopping, restaurants and entertainment, while the vibrant nightlife and bustling night markets of Patong are just a short distance away.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="kata-sea-breeze-resort.html">
+        <span class="rcard-img"><img src="img/kata-sea-breeze-resort/ksb-hero-pool.webp" alt="Kata Sea Breeze Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★+ · Kata</span>
+          <span class="rcard-name">Kata Sea Breeze Resort</span>
+          <span class="rcard-blurb">Kata Sea Breeze is located in the heart of Kata Beach, making it an ideal choice for travellers seeking a relaxing and comfortable getaway. With a wide range of facilities and amenities, it offers everything you need for a memorable and enjoyable stay.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="seaview-patong-hotel.html">
+        <span class="rcard-img"><img src="img/seaview-patong-hotel/seaview-patong-beach-longtail.webp" alt="Seaview Patong Hotel" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Patong</span>
+          <span class="rcard-name">Seaview Patong Hotel</span>
+          <span class="rcard-blurb">The Seaview Patong Hotel is a charming beachfront retreat in the heart of Patong. Perfectly located, it offers easy access to the lively entertainment of Bangla Road, vibrant local attractions, and the beautiful beaches and islands that make Phuket so popular.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="phuket-graceland-resort-spa.html">
+        <span class="rcard-img"><img src="img/phuket-graceland-resort-spa/graceland-aerial-beachfront.webp" alt="Phuket Graceland Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Patong</span>
+          <span class="rcard-name">Phuket Graceland Resort &amp; Spa</span>
+          <span class="rcard-blurb">The Phuket Graceland Resort is a luxurious beachfront property set along the stunning shores of Patong Beach. Whether you are seeking a relaxing seaside escape or an action-filled getaway, this resort offers something to suit every traveller.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--r"><span>Thailand, Phuket</span><span class="folio-n">11</span></footer></div>
+</section>
+<section class="spread chapter-cont" data-section="Phuket" data-pages="12–13">
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="the-kee-resort-spa.html">
+        <span class="rcard-img"><img src="img/the-kee-resort-spa/kee-lobby-2.webp" alt="The Kee Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Patong</span>
+          <span class="rcard-name">The Kee Resort &amp; Spa</span>
+          <span class="rcard-blurb">Experience international resort design inspired by modern Sino-Portuguese heritage, creating a warm and welcoming atmosphere just moments from the beach. Enjoy international cuisine at Kee Kitchen and the Lobby Bar, while the Kee Sky Lounge offers panoramic views over the ocean and vibrant Patong.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="andaman-seaview-hotel-karon.html">
+        <span class="rcard-img"><img src="img/andaman-seaview-hotel-karon/andaman-seaview-hero.webp" alt="Andaman Seaview Hotel" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Karon</span>
+          <span class="rcard-name">Andaman Seaview Hotel</span>
+          <span class="rcard-blurb">The 4-star Andaman Seaview Hotel in Karon offers a relaxed beachfront escape just steps from the soft sands of Karon Beach. Designed in a charming Sino-Portuguese style, the hotel features comfortable rooms, two swimming pools and an all-day dining restaurant. With its warm hospitality and convenient location close to shops and local attractions, it is an ideal choice for a laid-back Phuket getaway.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="centara-karon-resort.html">
+        <span class="rcard-img"><img src="img/centara-karon-resort/HERO-tropix-pool-322.webp" alt="Centara Karon Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Karon</span>
+          <span class="rcard-name">Centara Karon Resort</span>
+          <span class="rcard-blurb">Centara Karon Resort in Karon offers a vibrant tropical escape set just moments from Karon Beach. Surrounded by lush gardens and scenic hills, the resort features comfortable modern accommodation, multiple swimming pools, a spa, fitness centre and a variety of dining options. With excellent family-friendly facilities and easy access to local attractions, it is ideal for both couples and families seeking a relaxed Phuket holiday.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="centara-kata-resort.html">
+        <span class="rcard-img"><img src="img/centara-kata-resort/ckt-hero-emerald-pool.webp" alt="Centara Kata Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Kata</span>
+          <span class="rcard-name">Centara Kata Resort</span>
+          <span class="rcard-blurb">This family-friendly resort is just a short stroll from the long beach and warm waters, with a convenient shuttle service available. The welcoming sanctuary blends traditional Thai design with modern style. There are three pools, including a dedicated children&#x27;s pool with a water slide, while the others feature a swim-up bar and jacuzzi. Explore the restaurants while children enjoy the dedicated kids&#x27; club.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--l"><span class="folio-n">12</span><span>Thompsons Holidays</span></footer></div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="kata-palm-resort.html">
+        <span class="rcard-img"><img src="img/kata-palm-resort/kata-palm-pool-bar-2.webp" alt="Kata Palm Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Kata</span>
+          <span class="rcard-name">Kata Palm Resort</span>
+          <span class="rcard-blurb">The Kata Palm Resort is a family-friendly retreat set within lush tropical gardens. Facilities include a fitness centre, spa, swimming pools and children&#x27;s wading pools, along with a kids&#x27; club. Guests can also enjoy a variety of bars and restaurants, while Thai cooking classes and fruit carving lessons provide a fun and memorable experience.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="ozo-phuket.html">
+        <span class="rcard-img"><img src="img/ozo-phuket/ozo-pools%20HERO.webp" alt="OZO Phuket" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Kata</span>
+          <span class="rcard-name">OZO Phuket</span>
+          <span class="rcard-blurb">OZO Phuket is centrally located, offering easy access to the many vibrant attractions and facilities of this lively beach resort town. The pool area features a playful design with water spouts and a water slide for children, while the rooms offer a modern, minimalist style. Facilities include a restaurant, bar and relaxed chill-out space with a billiards table and more.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="rawai-palm-resort.html">
+        <span class="rcard-img"><img src="img/rawai-palm-resort/rawai-hero-pool.webp" alt="Rawai Palm Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Rawai</span>
+          <span class="rcard-name">Rawai Palm Resort</span>
+          <span class="rcard-blurb">Blending traditional and contemporary architecture, this hotel is located just 200m from the beach and five minutes from Promthep Cape, renowned for its spectacular sunsets. The resort offers a harmonious mix of tranquillity, luxury and natural beauty, making it an ideal choice for holidaymakers.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="sunwing-bangtao.html">
+        <span class="rcard-img"><img src="img/sunwing-bangtao/bwp-bangtao-grounds-1.webp" alt="Sunwing Bangtao Beach Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Bangtao</span>
+          <span class="rcard-name">Sunwing Bangtao Beach Resort</span>
+          <span class="rcard-blurb">Sunwing Bangtao Beach Resort is a vibrant, family-friendly resort just steps from Bangtao Beach, designed with spacious studios and suites that cater perfectly to couples and families. The resort offers multiple swimming pools, a kids&#x27; club, entertainment activities and convenient dining options, all within a relaxed tropical setting. With its welcoming atmosphere and excellent facilities, it is a great choice for an easy-going beachfront holiday in Phuket.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--r"><span>Thailand, Phuket</span><span class="folio-n">13</span></footer></div>
+</section>
+<section class="spread chapter-cont" data-section="Phuket" data-pages="14–15">
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="best-western-premier-bangtao.html">
+        <span class="rcard-img"><img src="img/best-western-premier-bangtao/best-western-premier-bangtao.webp" alt="Best Western Premier Bangtao Beach Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Bangtao</span>
+          <span class="rcard-name">Best Western Premier Bangtao Beach Resort &amp; Spa</span>
+          <span class="rcard-blurb">The resort is ideally situated on the white sandy beach of Bangtao Bay along the spectacular west coast, making it a perfect escape for couples and families. Relax on the beach or beside swimming pools set within tropical gardens. Facilities include a kids&#x27; club and fitness centre, with the option to learn to surf with a private instructor.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="oceanfront-beach-resort-spa-patong.html">
+        <span class="rcard-img"><img src="img/oceanfront-beach-resort-spa-patong/oceanfront-beach-resort-bar-1.webp" alt="Oceanfront Beach Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Patong</span>
+          <span class="rcard-name">Oceanfront Beach Resort &amp; Spa</span>
+          <span class="rcard-blurb">This luxury resort is perfectly located at the quiet end of Patong Beach, offering a peaceful retreat while still being close enough to enjoy the vibrant restaurants, lively bars and bustling night markets. A convenient shuttle service to Patong operates every 30 minutes.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="amari-phuket.html">
+        <span class="rcard-img"><img src="img/amari-phuket/3-amari-phuket-bird-eye-view.webp" alt="Amari Phuket" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Patong</span>
+          <span class="rcard-name">Amari Phuket</span>
+          <span class="rcard-blurb">Be captivated by the vibrant décor of the rooms, the garden restaurant and the award-winning spa. This tranquil oasis is perfectly located in the heart of Patong, just steps from the beach and a short walk from Patong&#x27;s wide selection of restaurants, shops, markets, cafés and bars.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="centara-grand-beach-resort-phuket.html">
+        <span class="rcard-img"><img src="img/centara-grand-beach-resort-phuket/cgbr-hero-lawn.webp" alt="Centara Grand Beach Resort Phuket" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Karon</span>
+          <span class="rcard-name">Centara Grand Beach Resort Phuket</span>
+          <span class="rcard-blurb">Centara Grand Beach Resort Phuket in Karon is a luxurious beachfront retreat set along the pristine sands of Karon Beach, framed by lush green hills. The resort offers elegant accommodation, a spectacular water park-style pool area, spa, fitness centre and a variety of dining options. With its stunning oceanfront setting and extensive facilities, it is an ideal choice for both couples and families seeking a relaxed yet refined Phuket escape.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--l"><span class="folio-n">14</span><span>Thompsons Holidays</span></footer></div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="the-shore-katathani.html">
+        <span class="rcard-img"><img src="img/the-shore-katathani/shore-hero-main-pool.webp" alt="The Shore at Katathani" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Kata</span>
+          <span class="rcard-name">The Shore at Katathani</span>
+          <span class="rcard-blurb">The Shore at Katathani in Kata is an exclusive adults-only beachfront retreat offering luxurious pool villas overlooking the Andaman Sea. Set along the pristine sands of Kata Noi Beach, the resort blends privacy, romance and world-class service. Guests can enjoy private infinity pools, fine dining, a spa and breathtaking sunset views, making it an idyllic escape for couples seeking tranquillity and indulgence in Phuket.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="katathani-beach-resort.html">
+        <span class="rcard-img"><img src="img/katathani-beach-resort/katathani-hero-resort.webp" alt="Katathani Phuket Beach Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Kata</span>
+          <span class="rcard-name">Katathani Phuket Beach Resort</span>
+          <span class="rcard-blurb">Katathani Phuket Beach Resort is a sprawling 5-star beachfront retreat on Kata Noi Beach, offering a choice of rooms, suites and pool villas set across landscaped gardens. Guests can enjoy multiple swimming pools, a spa and a wide range of dining options, making it an ideal base for families and couples alike.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="saii-laguna-phuket.html">
+        <span class="rcard-img"><img src="img/saii-laguna-phuket/saii-hero-aerial.webp" alt="SAii Laguna Phuket" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Bangtao</span>
+          <span class="rcard-name">SAii Laguna Phuket</span>
+          <span class="rcard-blurb">SAii Laguna Phuket in Bangtao is a contemporary beachfront resort set along the soft sands of Bangtao Beach, offering relaxed luxury within the renowned Laguna Phuket complex. The resort features stylish rooms and suites, many with ocean views, along with a lagoon-style pool, spa, fitness centre and a variety of dining options. With direct beach access and a wide range of activities nearby, it is ideal for both couples and families seeking a refined yet laid-back Phuket escape.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><a class="explore" href="phuket.html">
+        <img src="img/phuket-location/phuket-bangtao-beach.webp" alt="Phuket, Thailand" loading="lazy">
+        <span class="explore-text"><span class="explore-k">Destination guide</span><span class="explore-name">Explore Phuket &rarr;</span></span>
+      </a><footer class="folio folio--r"><span>Thailand, Phuket</span><span class="folio-n">15</span></footer></div>
+</section>
+<section class="spread chapter" id="bangkok" data-section="Bangkok" data-pages="16–17">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/bangkok-location/bangkok-hero.webp" alt="Bangkok, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 3 of 13</p>
+        <h2 class="chap-name">Bangkok</h2>
+        <p class="photo-standfirst">Grand temples, river life, street food and rooftop views in Thailand&#x27;s capital. Easy to pair with any island stay.</p>
+        <a class="map-link map-link--light chap-link" href="bangkok.html">Explore Bangkok</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">16</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="graph-hotel-bangkok.html">
+        <span class="rcard-img"><img src="img/graph-hotel-bangkok/graph-hero.webp" alt="The Graph Hotel Bangkok" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Bangkok</span>
+          <span class="rcard-name">The Graph Hotel Bangkok</span>
+          <span class="rcard-blurb">Located in the heart of vibrant Bangkok, The Graph Hotel is an ideal base for both business and leisure travellers. The MRT station is just a three-minute walk away, providing easy access to the city&#x27;s iconic attractions, while the rooftop pool offers the perfect place to unwind after a day of shopping and sightseeing.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="century-park-hotel.html">
+        <span class="rcard-img"><img src="img/century-park-hotel/century-park-hero.webp" alt="Century Park Hotel" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Bangkok</span>
+          <span class="rcard-name">Century Park Hotel</span>
+          <span class="rcard-blurb">Enjoy a warm welcome and friendly hospitality at this centrally located Bangkok hotel, perfectly positioned for shopping and cultural attractions. Relax in spacious rooms and make the most of the restaurants, bars, fitness centre and outdoor pool, surrounded by a lush urban oasis.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="landmark-bangkok-hotel.html">
+        <span class="rcard-img"><img src="img/landmark-bangkok-hotel/the-landmark-bangkok-new-entrance-1.webp" alt="The Landmark Bangkok" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Bangkok</span>
+          <span class="rcard-name">The Landmark Bangkok</span>
+          <span class="rcard-blurb">The luxurious Landmark Bangkok is an elegant retreat on vibrant Sukhumvit Road, with easy access to the BTS Skytrain, museums and world-class shopping. Savour exceptional dining with panoramic city views, especially spectacular after dark, before unwinding by the hotel&#x27;s tropical-style pool.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="amari-bangkok.html">
+        <span class="rcard-img"><img src="img/amari-bangkok/amari-bangkok-exterior-day.jpg" alt="Amari Bangkok" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Bangkok</span>
+          <span class="rcard-name">Amari Bangkok</span>
+          <span class="rcard-blurb">Located in the heart of Bangkok&#x27;s vibrant shopping and business district, Amari Bangkok is a stylish 5-star hotel offering modern comfort and warm Thai hospitality. Just steps from major malls and attractions, the hotel features spacious rooms, a relaxing spa, fitness centre and a choice of dining options. An inviting urban retreat, it provides the perfect base for exploring the city.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--r"><span>Thailand, Bangkok</span><span class="folio-n">17</span></footer></div>
+</section>
+<section class="spread chapter" id="koh-samui" data-section="Koh Samui" data-pages="18–19">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/koh-samui-location/koh-samui-hero.webp" alt="Koh Samui, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 4 of 13</p>
+        <h2 class="chap-name">Koh Samui</h2>
+        <p class="photo-standfirst">A palm-covered island in the Gulf of Thailand, centred on the long sands of Chaweng and quieter bays beyond.</p>
+        <a class="map-link map-link--light chap-link" href="koh-samui.html">Explore Koh Samui</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">18</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="chaba-cabana-beach-resort.html">
+        <span class="rcard-img"><img src="img/chaba-cabana-beach-resort/chaba-cabana-hero.webp" alt="Chaba Cabana Beach Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Chaweng Beach</span>
+          <span class="rcard-name">Chaba Cabana Beach Resort</span>
+          <span class="rcard-blurb">Perfectly positioned at the peaceful northern end of Chaweng Beach, this charming retreat is just minutes from shopping, sightseeing and the lively Chaweng area. It offers a picturesque and tranquil setting, ideal for those looking to unwind and soak up the sun.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="chaweng-regent-beach-resort.html">
+        <span class="rcard-img"><img src="img/chaweng-regent-beach-resort/beach.webp" alt="Chaweng Regent Beach Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★+ · Chaweng Beach</span>
+          <span class="rcard-name">Chaweng Regent Beach Resort</span>
+          <span class="rcard-blurb">Enjoy a taste of tropical living with sweeping ocean views at this stunning beachfront resort on Chaweng Beach. Vibrant entertainment venues, restaurants and shopping are all within walking distance, offering convenience and variety. Experience the perfect blend of luxury and comfort.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="amari-koh-samui.html">
+        <span class="rcard-img"><img src="img/amari-koh-samui/amari-koh-samui-beach-1-1.webp" alt="Amari Koh Samui" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Chaweng Beach</span>
+          <span class="rcard-name">Amari Koh Samui</span>
+          <span class="rcard-blurb">Amari Koh Samui is a contemporary beachfront resort set along the tranquil shores of Chaweng Beach, offering a relaxed island escape with modern Thai hospitality. The resort features stylish rooms and suites surrounded by tropical gardens, along with multiple swimming pools, a fitness centre, spa and a selection of dining venues. With its prime beachfront location and warm service, it is an ideal choice for both couples and families seeking a laid-back Koh Samui getaway.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="melati-beach-resort.html">
+        <span class="rcard-img"><img src="img/melati-beach-resort/HERO%20NEW.webp" alt="Melati Beach Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Thongson Bay</span>
+          <span class="rcard-name">Melati Beach Resort &amp; Spa</span>
+          <span class="rcard-blurb">Melati Beach Resort &amp; Spa is a serene beachfront retreat nestled on a quiet stretch of Thongson Bay in Koh Samui. Blending traditional Thai design with contemporary luxury, the resort offers elegant rooms, suites and private pool villas surrounded by lush tropical gardens. Guests can enjoy two swimming pools, a spa, fine dining and direct access to a peaceful sandy beach, making it an ideal escape for relaxation and romance.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><footer class="folio folio--r"><span>Thailand, Koh Samui</span><span class="folio-n">19</span></footer></div>
+</section>
+<section class="spread chapter" id="krabi" data-section="Krabi" data-pages="20–21">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/krabi-location/krabi-hero.webp" alt="Krabi, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 5 of 13</p>
+        <h2 class="chap-name">Krabi</h2>
+        <p class="photo-standfirst">Limestone cliffs, Ao Nang&#x27;s beachfront and longtail trips out to Railay and the islands.</p>
+        <a class="map-link map-link--light chap-link" href="krabi.html">Explore Krabi</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">20</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="krabi-chada-resort.html">
+        <span class="rcard-img"><img src="img/krabi-chada-resort/krabi-chada-pool-access-1.webp" alt="Krabi Chada Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★ · Krabi</span>
+          <span class="rcard-name">Krabi Chada Resort</span>
+          <span class="rcard-blurb">Located on Ao-Nang mountain with stunning views over the tranquil Andaman sea, this Oriental-style hotel is just 20 minutes&#x27; drive to the centre of Krabi and a 10-minute walk to idyllic Ao-Nang beach.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="chada-thai-village-resort.html">
+        <span class="rcard-img"><img src="img/chada-thai-village-resort/chada-thai-village-pool-1.webp" alt="Cha Da Thai Village Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Krabi</span>
+          <span class="rcard-name">Cha Da Thai Village Resort</span>
+          <span class="rcard-blurb">Designed in a traditional Thai style, the resort features beautiful architecture and lush tropical gardens that create a serene and peaceful atmosphere. Facilities include outdoor swimming pools, a fitness centre, a spa, and a selection of dining options.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="krabi-la-playa-resort.html">
+        <span class="rcard-img"><img src="img/krabi-la-playa-resort/la-playa-pool.webp" alt="Krabi La Playa Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Krabi</span>
+          <span class="rcard-name">Krabi La Playa Resort</span>
+          <span class="rcard-blurb">Set within two acres of exquisite gardens, this resort features unique swimming pools, whirlpools and poolside salas for traditional Thai massages. The beach, local restaurants, lively bars and night markets are all nearby. Relax at the spa while children enjoy fun-filled activities at the kids&#x27; club.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><a class="explore" href="krabi.html">
+        <img src="img/krabi-location/krabi-coast.webp" alt="Krabi, Thailand" loading="lazy">
+        <span class="explore-text"><span class="explore-k">Destination guide</span><span class="explore-name">Explore Krabi &rarr;</span></span>
+      </a><footer class="folio folio--r"><span>Thailand, Krabi</span><span class="folio-n">21</span></footer></div>
+</section>
+<section class="spread chapter" id="phi-phi-island" data-section="Phi Phi Island" data-pages="22–23">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/phi-phi-location/phi-phi-hero.webp" alt="Phi Phi Island, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 6 of 13</p>
+        <h2 class="chap-name">Phi Phi Island</h2>
+        <p class="photo-standfirst">Turquoise bays, snorkelling and Maya Bay, a boat ride from Phuket or Krabi.</p>
+        <a class="map-link map-link--light chap-link" href="phi-phi-island.html">Explore Phi Phi Island</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">22</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="saii-phi-phi-island-village.html">
+        <span class="solo-img"><img src="img/saii-phi-phi-island-village/saii-phiphi-beach-aerial.webp" alt="SAii Phi Phi Island Village" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">★★★★★ · Phi Phi Island</span>
+          <span class="solo-name">SAii Phi Phi Island Village</span>
+          <span class="solo-blurb">This dream-like resort is set directly on the beach, overlooking the clear turquoise waters of the warm Andaman Sea. Accommodation is in traditional Thai-style bungalows for an authentic experience. Guests can enjoy the spa, cooking classes, hiking, sea canoeing, fishing and a variety of daily excursions, including long-tail boat trips. An array of dining options is also available.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Phi Phi Island</span><span class="folio-n">23</span></footer></div>
+</section>
+<section class="spread chapter" id="koh-lanta" data-section="Koh Lanta" data-pages="24–25">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/destinations/lanta-coast-aerial.webp" alt="Koh Lanta, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 7 of 13</p>
+        <h2 class="chap-name">Koh Lanta</h2>
+        <p class="photo-standfirst">A laid-back island south of Krabi with long west-coast beaches and easy sunsets.</p>
+        <a class="map-link map-link--light chap-link" href="koh-lanta.html">Explore Koh Lanta</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">24</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="chada-lanta-beach-resort.html">
+        <span class="solo-img"><img src="img/chada-lanta-beach-resort/pool%20from%20above.webp" alt="Chada Lanta Beach Resort" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">★★★★★ · Koh Lanta</span>
+          <span class="solo-name">Chada Lanta Beach Resort</span>
+          <span class="solo-blurb">Enjoy a warm welcome at this exotic, modern resort on Lanta Island. Drift through the expansive lagoon-style pool and pause at the pool bar for refreshing cocktails. Facilities include a kids&#x27; club, gym and spa, making it an ideal choice for a relaxing and indulgent escape with excellent amenities, delicious cuisine and attentive hospitality.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Koh Lanta</span><span class="folio-n">25</span></footer></div>
+</section>
+<section class="spread chapter" id="khao-lak" data-section="Khao Lak" data-pages="26–27">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/khao-lak-location/khao-lak-hero.webp" alt="Khao Lak, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 8 of 13</p>
+        <h2 class="chap-name">Khao Lak</h2>
+        <p class="photo-standfirst">A quieter stretch of Andaman coastline north of Phuket, and the gateway to the Similan Islands.</p>
+        <a class="map-link map-link--light chap-link" href="khao-lak.html">Explore Khao Lak</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">26</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="x10-khaolak-resort.html">
+        <span class="rcard-img"><img src="img/x10-khaolak-resort/x10-hero.webp" alt="X10 Khaolak Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★+ · Khao Lak</span>
+          <span class="rcard-name">X10 Khaolak Resort</span>
+          <span class="rcard-blurb">X10 Khaolak Resort sits right on the beach in Khao Lak, a short walk from the shops and restaurants of the town centre. Families are well looked after, with five swimming pools including two children&#x27;s pools, water slides and a splash playground, a kids&#x27; club and Kids Suites with bunk beds, while the Beach Wing adds pool-access rooms and suites for couples. A swim-up pool bar, a seaside seafood kitchen, the Sun Spa and a fitness centre complete the stay.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="khaolak-merlin-resort.html">
+        <span class="rcard-img"><img src="img/khaolak-merlin-resort/merlin-hero.webp" alt="Khaolak Merlin Resort" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★ · Khao Lak</span>
+          <span class="rcard-name">Khaolak Merlin Resort</span>
+          <span class="rcard-blurb">A spectacular cascading pool is nestled within the serene surroundings, while activities including a fitness centre, tennis and nature walks ensure plenty of opportunities to stay active and energised.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="mai-khaolak-beach-resort-spa.html">
+        <span class="rcard-img"><img src="img/mai-khaolak-beach-resort-spa/mai-khaolak-hero.webp" alt="Mai Khaolak Beach Resort &amp; Spa" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Khao Lak</span>
+          <span class="rcard-name">Mai Khaolak Beach Resort &amp; Spa</span>
+          <span class="rcard-blurb">The elegant Mai Khao Lak Beach Resort is set on a pristine beach overlooking the Andaman Sea. Separate family and adult wings ensure both fun and privacy for all ages. Facilities include swimming pools and children&#x27;s pools, while the adults&#x27; zone features a private pool and spa. Other amenities include restaurants, a food court, taverna, coffee shop and bar.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><a class="explore" href="khao-lak.html">
+        <img src="img/khao-lak-location/khao-lak-beach-2.webp" alt="Khao Lak, Thailand" loading="lazy">
+        <span class="explore-text"><span class="explore-k">Destination guide</span><span class="explore-name">Explore Khao Lak &rarr;</span></span>
+      </a><footer class="folio folio--r"><span>Thailand, Khao Lak</span><span class="folio-n">27</span></footer></div>
+</section>
+<section class="spread chapter" id="coconut-island" data-section="Coconut Island" data-pages="28–29">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/coconut-island-location/coconut-island-hero.webp" alt="Coconut Island, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 9 of 13</p>
+        <h2 class="chap-name">Coconut Island</h2>
+        <p class="photo-standfirst">A small island just off Phuket&#x27;s east coast, minutes by boat and well away from the crowds.</p>
+        <a class="map-link map-link--light chap-link" href="coconut-island.html">Explore Coconut Island</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">28</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--cardstack"><div class="cardstack"><a class="rcard" href="island-escape-by-burasari.html">
+        <span class="rcard-img"><img src="img/island-escape-by-burasari/island-escape-hero.webp" alt="Island Escape Burasari" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Coconut Island</span>
+          <span class="rcard-name">Island Escape Burasari</span>
+          <span class="rcard-blurb">Escape to this secluded paradise, where stylish rooms and private villas offer the perfect tropical retreat. Unwind with a spa treatment, relax by the pool or sway in a hammock overlooking the adults-only lagoon. While children enjoy the adventure-filled Kids Club, adults can savour sunset drinks from the treetop bar.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><a class="rcard" href="barcelo-coconut-island.html">
+        <span class="rcard-img"><img src="img/barcelo-coconut-island/barcelo-island-hd.webp" alt="Barcelo Coconut Island" loading="lazy"></span>
+        <span class="rcard-text">
+          <span class="rcard-meta">★★★★★ · Coconut Island</span>
+          <span class="rcard-name">Barcelo Coconut Island</span>
+          <span class="rcard-blurb">Set on the idyllic Coconut Island just off Phuket&#x27;s east coast, offering a blend of luxury and laid-back island living. Surrounded by pristine beaches and lush greenery, the resort features stylish suites and private villas, many with their own pools. Guests can enjoy a wide range of facilities including multiple dining venues, a spa, water sports and a stunning lagoon-style pool, all within a serene island setting perfect for relaxation and escape.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a></div><a class="explore" href="coconut-island.html">
+        <img src="img/barcelo-coconut-island/barcelo-beachfront-pool.webp" alt="Coconut Island, Thailand" loading="lazy">
+        <span class="explore-text"><span class="explore-k">Destination guide</span><span class="explore-name">Explore Coconut Island &rarr;</span></span>
+      </a><footer class="folio folio--r"><span>Thailand, Coconut Island</span><span class="folio-n">29</span></footer></div>
+</section>
+<section class="spread chapter" id="samet-nangshe" data-section="Samet Nangshe" data-pages="30–31">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/destinations/samet-james-bond-island.webp" alt="Samet Nangshe, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 10 of 13</p>
+        <h2 class="chap-name">Samet Nangshe</h2>
+        <p class="photo-standfirst">A hilltop viewpoint over the karsts of Phang Nga Bay, best seen at sunrise.</p>
+        <a class="map-link map-link--light chap-link" href="samet-nangshe.html">Explore Samet Nangshe</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">30</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="beyond-skywalk-nangshi.html">
+        <span class="solo-img"><img src="img/beyond-skywalk-nangshi/beyond-skywalk-hero.webp" alt="Beyond Skywalk Nangshi" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">★★★★ · Samet Nangshe</span>
+          <span class="solo-name">Beyond Skywalk Nangshi</span>
+          <span class="solo-blurb">A breathtaking hillside retreat overlooking Phang Nga Bay, famous for its iconic glass skywalk and sweeping ocean views. This unique escape blends modern comfort with dramatic natural scenery, offering stylish rooms, serene surroundings, and unforgettable sunrise moments above the limestone cliffs.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Samet Nangshe</span><span class="folio-n">31</span></footer></div>
+</section>
+<section class="spread chapter" id="khao-sok" data-section="Khao Sok" data-pages="32–33">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/destinations/khaosok-cheow-lan-lake.webp" alt="Khao Sok, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 11 of 13</p>
+        <h2 class="chap-name">Khao Sok</h2>
+        <p class="photo-standfirst">Ancient rainforest, Cheow Lan Lake and jungle camps in the heart of southern Thailand.</p>
+        <a class="map-link map-link--light chap-link" href="khao-sok.html">Explore Khao Sok</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">32</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="elephant-hills.html">
+        <span class="solo-img"><img src="img/elephant-hills/elephant-hills-hero.webp" alt="Elephant Hills" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">Khao Sok</span>
+          <span class="solo-name">Elephant Hills</span>
+          <span class="solo-blurb">Experience Thailand&#x27;s first luxury tented jungle camp, where an African-style safari meets the beauty of the Thai rainforest. Elephant Hills offers two unique camps—Elephant Camp and the floating Rainforest Camp—both located in Khao Sok and easily accessible from Phuket, Khao Lak, Krabi and Koh Samui.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Khao Sok</span><span class="folio-n">33</span></footer></div>
+</section>
+<section class="spread chapter" id="chiang-mai" data-section="Chiang Mai" data-pages="34–35">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/chiang-mai-location/chiang-mai-hero.webp" alt="Chiang Mai, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 12 of 13</p>
+        <h2 class="chap-name">Chiang Mai</h2>
+        <p class="photo-standfirst">Northern hills, old-city temples, night markets and cooler mountain air.</p>
+        <a class="map-link map-link--light chap-link" href="chiang-mai.html">Explore Chiang Mai</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">34</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="the-bush-camp.html">
+        <span class="solo-img"><img src="img/the-bush-camp/bush-camp-hero.jpg" alt="The Bush Camp" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">Chiang Mai</span>
+          <span class="solo-name">The Bush Camp</span>
+          <span class="solo-blurb">An authentic safari-style retreat set in the lush countryside of Chiang Mai, offering a unique glamping experience close to nature. Stay in stylish tents overlooking rolling hills and enjoy unforgettable encounters with elephants in an ethical, natural environment. Perfect for a peaceful, back-to-nature escape with a touch of adventure.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Chiang Mai</span><span class="folio-n">35</span></footer></div>
+</section>
+<section class="spread chapter" id="pattaya" data-section="Pattaya" data-pages="36–37">
+  <div class="page page--photo">
+    <div class="photo-hold">
+      <img src="img/destinations/pattaya-ko-lan-tawaen.webp" alt="Pattaya, Thailand" loading="lazy">
+      <div class="photo-cap">
+        <p class="chap-no">Destination 13 of 13</p>
+        <h2 class="chap-name">Pattaya</h2>
+        <p class="photo-standfirst">A beach city on the Gulf coast, around two hours from Bangkok, with shows, water parks and nightlife.</p>
+        <a class="map-link map-link--light chap-link" href="pattaya.html">Explore Pattaya</a>
+      </div>
+    </div>
+    <footer class="folio folio--l"><span class="folio-n">36</span><span>Thompsons Holidays</span></footer>
+  </div>
+  <div class="page page--solo"><a class="solo" href="hard-rock-hotel-pattaya.html">
+        <span class="solo-img"><img src="img/hard-rock-hotel-pattaya/hard-rock-pool%20HERO.webp" alt="Hard Rock Hotel Pattaya" loading="lazy"></span>
+        <span class="solo-text">
+          <span class="rcard-meta">★★★★ · Pattaya</span>
+          <span class="solo-name">Hard Rock Hotel Pattaya</span>
+          <span class="solo-blurb">A vibrant beachfront hotel in the heart of Pattaya, combining bold rock &#x27;n&#x27; roll style with modern comfort. Enjoy spacious rooms, a lively pool scene, great dining, and a fun, energetic atmosphere just steps from the beach and city attractions.</span>
+          <span class="rcard-link">View hotel &amp; video &rarr;</span>
+        </span>
+      </a><footer class="folio folio--r"><span>Thailand, Pattaya</span><span class="folio-n">37</span></footer></div>
+</section>
+<section class="spread spread--why" id="why" data-section="Why travel with Thompsons" data-pages="38–39">
+  <div class="page page--why-l">
+    <div class="why-hero">
+      <!-- EDIT: hero photo -->
+      <img src="img/phuket-location/phuket-kata-beach.webp" alt="Kata Beach, Phuket" fetchpriority="high">
+      <h2 class="why-hero-title"><span>This way to</span> <strong>Paradise</strong></h2>
+    </div>
+    <div class="why-panel">
+      <h2>Why Thailand with Thompsons?</h2>
+      <p>Discover the Land of Smiles, from island hideaways and turquoise bays to golden temples, buzzing night markets and misty northern hills. Indulge in world-famous food, island hopping, spa days and jungle adventures. Discover Thailand with Thompsons and let us create a tailor-made holiday for your budget and requirements.</p>
+      <p class="why-tag">Pack your bags and experience the Land of Smiles.</p>
+    </div>
+    <div class="why-cols">
+      <div><h3>Travel with confidence</h3><p>With over 45 years of trusted experience in organising unforgettable holidays around the world, you are assured of expert advice when it comes to Thailand. Thompsons Holidays is a division of Cullinan Holdings Group, and our financial stability is the key to a hassle-free holiday.</p></div>
+      <div><h3>Unrivalled value for money</h3><p>As the largest South African tour operator, our buying power means you get the best deals on your holiday, unrivalled value for money and excellent bonus offerings.</p></div>
+    </div>
+    <p class="careline"><span class="careline-icon" aria-hidden="true">24/7</span><span>We are with you all the way. Our Care Line is your friend in an emergency.</span></p>
+    <footer class="folio folio--l"><span class="folio-n">38</span><span>www.thompsons.co.za</span></footer>
+  </div>
+  <div class="page page--why-r">
+    <div class="why-title">
+      <h2>Thailand</h2>
+      <p class="why-script">The Land of Smiles</p>
+    </div>
+    <!-- EDIT: the five sides of Thailand -->
+    <div class="sides"><div class="side side--coral"><img class="side-img" src="img/destinations/krabi-railay-aerial.webp" alt="Railay Beach, Krabi, from the air" loading="lazy"><div class="side-text"><h3>The island side</h3><p>Thailand&#x27;s Andaman and Gulf coasts are lined with white-sand beaches and clear water, from Phuket and Krabi to Koh Samui and Phi Phi.</p></div></div><div class="side side--cyan"><img class="side-img" src="img/destinations/bangkok-wat-arun-sunset.webp" alt="Wat Arun at sunset, Bangkok" loading="lazy"><div class="side-text"><h3>The cultural side</h3><p>Golden temples, floating markets and centuries of tradition, from Bangkok&#x27;s Grand Palace to the old city of Chiang Mai.</p></div></div><div class="side side--coral"><img class="side-img" src="img/destinations/bangkok-yaowarat-street-food.webp" alt="Street food in Yaowarat, Bangkok" loading="lazy"><div class="side-text"><h3>The foodie side</h3><p>Street-food stalls, night markets and cooking classes. Taste fragrant curries, fresh seafood and tropical fruit wherever you go.</p></div></div><div class="side side--cyan"><img class="side-img" src="img/the-shore-katathani/shore-spa.webp" alt="Spa treatment room at The Shore at Katathani" loading="lazy"><div class="side-text"><h3>The pampering side</h3><p>Traditional Thai massage, beachfront spas and wellness retreats, offering treatments for your relaxation and well-being.</p></div></div><div class="side side--coral"><img class="side-img" src="img/destinations/kohyao-sunset-kayak.webp" alt="Kayaking at sunset off Koh Yao" loading="lazy"><div class="side-text"><h3>The adventurous side</h3><p>Snorkel coral reefs, kayak through sea caves, cruise past limestone islands and trek the ancient rainforest of Khao Sok.</p></div></div></div>
+    <a class="pill-link pill-cta why-cta" href="index.html#back"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12.5a7.5 7.5 0 0 1-11 6.6L4 20.5l1.4-4.6A7.5 7.5 0 1 1 20 12.5z"/><path d="M9 11.5h6M9 14.5h4"/></svg><span>Chat with a consultant</span><span class="cta-arrow"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <footer class="folio folio--r"><span>The Land of Smiles</span><span class="folio-n">39</span></footer>
   </div>
 </section>
-
-<section class="section">
-  <div class="container">
-    <div class="kbyg">
-      <span class="eyebrow" style="color:#FFE7D3;">Plan Ahead</span>
-      <h2>Know Before You Go</h2>
-      <div class="kbyg-grid">
-        <div class="kbyg-item"><h4>Language</h4><p>Thai is the official language. English is widely spoken.</p></div>
-        <div class="kbyg-item"><h4>Currency</h4><p>Thai Baht. Major cards (Visa, Mastercard, Amex) widely accepted.</p></div>
-        <div class="kbyg-item"><h4>Time Zone</h4><p>5 hours ahead of South Africa.</p></div>
-        <div class="kbyg-item"><h4>Weather</h4><p>Hot season Mar–May, monsoon Jun–Oct, cool season Nov–Feb.</p></div>
+<section class="sheet back back--photo" id="back" data-section="Contact" data-pages="40">
+  <figure class="back-photo"><img src="img/phuket-location/phuket-longtail-boats.webp" alt="Longtail boats moored off a Thai beach" loading="lazy"></figure>
+  <div class="back-inner">
+    <img class="back-logo" src="img/thompsons-logo-white.svg" alt="Thompsons Holidays" width="190" height="82">
+    <div class="back-grid">
+      <div>
+        <h2 class="back-title">Ready when you are</h2>
+        <p>Talk to a Thailand specialist about any hotel in this brochure.</p>
+        <!-- EDIT: contact details -->
+        <ul class="back-phones">
+          <li><span>Johannesburg</span><a href="tel:+27117707700">011 770 7700</a></li>
+          <li><span>Cape Town</span><a href="tel:+27214089500">021 408 9500</a></li>
+          <li><span>Durban</span><a href="tel:+27312753500">031 275 3500</a></li>
+          <li><span>After-hours emergencies only</span><a href="tel:+27823300851">082 330 0851</a></li>
+          <li><span>Email</span><a href="mailto:info@thompsons.co.za">info@thompsons.co.za</a></li>
+        </ul>
       </div>
     </div>
+    <p class="back-small">Thompsons Holidays is a division of Cullinan Holdings Group.</p>
   </div>
 </section>
-
-<section class="section section--tight">
-  <div class="container">
-    <div class="center" style="margin-bottom:40px;">
-      <span class="eyebrow">Thompsons Holidays</span>
-      <h2>Reasons to Travel With Us</h2>
-    </div>
-    <div class="reasons-grid">
-      <div class="reason-card">
-        <h3>45+ Years of Experience</h3>
-        <p>A division of Cullinan Holdings Group — our financial stability is the key to a hassle-free holiday.</p>
-      </div>
-      <div class="reason-card">
-        <h3>Unrivalled Value</h3>
-        <p>As South Africa's largest tour operator, our buying power gets you the best deals, tried and tested.</p>
-      </div>
-      <div class="reason-card">
-        <h3>We Are With You</h3>
-        <p>Our Care Line is your friend in an emergency — all the way through your Thailand adventure.</p>
-      </div>
-    </div>
-    <div class="center" style="margin-top:34px;">
-      <a href="reasons-to-travel.html" class="card-link">Read more about why to travel with Thompsons →</a>
-    </div>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo" aria-label="Thompsons Holidays"><img src="img/thompsons-logo.svg" alt="Thompsons Holidays" width="168" height="73"></a>
-        <p>Thompsons Holidays is a division of Cullinan Holdings Group — South Africa&#x27;s largest tour operator, with over 45 years of travel expertise.</p>
-      </div>
-      <div class="footer-col footer-col--regions">
-        <h4>Destinations</h4>
-        <div class="footer-links footer-links--two">
-        <a href="koh-yao.html">Koh Yao</a>
-        <a href="phuket.html">Phuket</a>
-        <a href="bangkok.html">Bangkok</a>
-        <a href="koh-samui.html">Koh Samui</a>
-        <a href="krabi.html">Krabi</a>
-        <a href="phi-phi-island.html">Phi Phi Island</a>
-        <a href="koh-lanta.html">Koh Lanta</a>
-        <a href="khao-lak.html">Khao Lak</a>
-        <a href="coconut-island.html">Coconut Island</a>
-        <a href="samet-nangshe.html">Samet Nangshe</a>
-        <a href="khao-sok.html">Khao Sok</a>
-        <a href="chiang-mai.html">Chiang Mai</a>
-        <a href="pattaya.html">Pattaya</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>About</h4>
-        <div class="footer-links">
-          <a href="reasons-to-travel.html">Why Travel With Thompsons</a>
-          <a href="regions.html">All Destinations</a>
-          <a href="contact.html">Contact Us</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Talk To Us</h4>
-        <div class="footer-links">
-          <a href="tel:+27860114548">0860 11 45 48</a>
-          <a href="mailto:thailand@thompsons.co.za">thailand@thompsons.co.za</a>
-          <a href="contact.html">Care Line — 24/7 while you travel</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <span>© 2026 Thompsons Holidays — a division of Cullinan Holdings Group.</span>
-        <span>Design mockup by Design Dept — content pending final client sign-off.</span>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+</main>
+<script src="brochure.js"></script>
 </body>
 </html>

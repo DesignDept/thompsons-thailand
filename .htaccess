@@ -1,0 +1,66 @@
+# Thompsons Thailand brochure: security settings (Apache / LiteSpeed hosting)
+# Place this file in the same folder as index.html.
+
+# 1. Always use HTTPS (needs an SSL certificate on the domain; most hosts include a free one)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Clean addresses: /amari-phuket instead of /amari-phuket.html
+<IfModule mod_rewrite.c>
+  # old links ending in .html (and index.html) redirect to the clean address
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?#] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?#] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  # a trailing slash on a page address is dropped (keeps images and links working)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{THE_REQUEST} \s/+(.+?)/[\s?#]
+  RewriteRule ^ /%1 [R=301,L,NE]
+  # serve the .html file behind each clean address
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+# Hotlink protection: other websites can't embed or link straight to the images, videos, CSS or JS
+<IfModule mod_rewrite.c>
+  RewriteCond %{HTTP_REFERER} !^$
+  RewriteCond %{HTTP_REFERER}::%{HTTP_HOST} !^https?://(?:www\.)?([^/]+)(?:/[^:]*)?::(?:www\.)?\1$ [NC]
+  RewriteRule \.(?:jpe?g|png|gif|webp|svg|mp4|webm|css|js)$ - [F,NC,L]
+</IfModule>
+
+# 2. Never show a list of the files in a folder
+Options -Indexes
+DirectoryIndex index.html
+
+# 3. Block hidden files, backups and anything that isn't part of the website
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(bak|old|orig|zip|rar|7z|tar|gz|sql|log|ini|py|sh|json|md|txt|psd|ai|eps)$">
+  Require all denied
+</FilesMatch>
+
+# 4. Security headers
+<IfModule mod_headers.c>
+  # Only load scripts, fonts, images and video from this site, Google Fonts and YouTube
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://img.youtube.com https://i.ytimg.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+  # Stop other websites showing the brochure inside a frame (clickjacking)
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # Stop browsers guessing file types
+  Header always set X-Content-Type-Options "nosniff"
+  # Share only the domain name when visitors click links to other sites
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # The brochure never needs the camera, microphone, location or payments
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # Remember to use HTTPS for 6 months (remove this line if the domain ever loses its SSL certificate)
+  Header always set Strict-Transport-Security "max-age=15552000; includeSubDomains" "expr=%{HTTPS} == 'on'"
+  Header unset X-Powered-By
+</IfModule>
+
+# 5. Hide the server version on error pages
+ServerSignature Off
